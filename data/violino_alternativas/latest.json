@@ -1,0 +1,1830 @@
+{
+  "schema": 1,
+  "monitor": "violino_alternativas",
+  "name": "Violinos 4/4 — oportunidades secundárias",
+  "date": "2026-12-13",
+  "run_at": "2026-12-13T21:53:00.939379+00:00",
+  "status": "partial",
+  "observations": [
+    {
+      "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
+      "observed_at": "2026-12-13T21:52:29.155281+00:00",
+      "data": {
+        "title": "Violino Eagle 4/4 VE-145 Ajustado Luthier",
+        "seller": "Música Mais Spalla",
+        "price": null,
+        "currency": null,
+        "price_kind": "unknown",
+        "availability": "unknown",
+        "condition": "unknown",
+        "model": "VE145",
+        "model_profile": {
+          "id": "VE145",
+          "name": "Eagle VE145",
+          "tier": "equivalente",
+          "target": 1200,
+          "pattern": "\\bve[\\s_-]*145\\b",
+          "summary": "Master; abeto e maple sólidos, componentes de ébano; brilhante envelhecido.",
+          "spec": "https://eagle.com.br/ve145/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "Violino Eagle 4/4 VE-145 Ajustado Luthier",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
+      "observed_at": "2026-12-13T21:52:30.911164+00:00",
+      "data": {
+        "title": "Violino Eagle 4/4 VE-244 Ajustado Luthier",
+        "seller": "Música Mais Spalla",
+        "price": null,
+        "currency": null,
+        "price_kind": "unknown",
+        "availability": "unknown",
+        "condition": "unknown",
+        "model": "VE244",
+        "model_profile": {
+          "id": "VE244",
+          "name": "Eagle VE244",
+          "tier": "equivalente",
+          "target": 1200,
+          "pattern": "\\bve[\\s_-]*244\\b",
+          "summary": "Master; abeto e maple sólidos, componentes de ébano, acabamento acetinado.",
+          "spec": "https://eagle.com.br/ve244/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "Violino Eagle 4/4 VE-244 Ajustado Luthier",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
+      "observed_at": "2026-12-13T21:52:32.697871+00:00",
+      "data": {
+        "title": "Violino Eagle 4/4 VE-441 Completo Ajustado Luthier",
+        "seller": "Música Mais Spalla",
+        "price": null,
+        "currency": null,
+        "price_kind": "unknown",
+        "availability": "unknown",
+        "condition": "unknown",
+        "model": "VE441",
+        "model_profile": {
+          "id": "VE441",
+          "name": "Eagle VE441",
+          "tier": "economico",
+          "target": 900,
+          "pattern": "\\bve[\\s_-]*441\\b",
+          "summary": "Pro Series; madeiras sólidas, espelho em ébano e demais componentes Boxwood.",
+          "spec": "https://eagle.com.br/ve441/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "Violino Eagle 4/4 VE-441 Completo Ajustado Luthier",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
+      "observed_at": "2026-12-13T21:52:34.284702+00:00",
+      "data": {
+        "title": "VIOLINO EAGLE VE244 4/4 AJUSTADO POR LUTHIER PROFISSIONAL*",
+        "seller": "Marcelo Moreira",
+        "price": 1349.1,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VE244",
+        "model_profile": {
+          "id": "VE244",
+          "name": "Eagle VE244",
+          "tier": "equivalente",
+          "target": 1200,
+          "pattern": "\\bve[\\s_-]*244\\b",
+          "summary": "Master; abeto e maple sólidos, componentes de ébano, acabamento acetinado.",
+          "spec": "https://eagle.com.br/ve244/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "VIOLINO EAGLE VE244 4/4 AJUSTADO POR LUTHIER PROFISSIONAL* Descubra VIOLINO e outros instrumentos de cordas na Marcelo Moreira Musical",
+          "individual": null,
+          "ready": "POR LUTHIER PROFISSIONAL, VOCÊ VAI RECEBER SEU VIOLINO PRONTO PARA TOCAR!",
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": "de - com aplicação de \"Olho Paris\" no estandarte e nas cravelhas - o que agrega refinamento estético a altura de sua sonoridade, apurada e com ótima proje",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "icro Afinação: 4 Cordas -Acabamento: Verniz brilhante -Arco: Madeira com \"Olho Paris\" e Crina Animal Genuína -Espelho: Ébano -Queixeira: Ébano -Estan"
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "to: Verniz brilhante -Arco: Madeira com \"Olho Paris\" e Crina Animal Genuína -Espelho: Ébano -Queixeira: Ébano -Estandarte: Ébano com \"Olho Paris\" -Cravelhas:"
+          },
+          "estojo": {
+            "status": "mentioned_review_required",
+            "evidence": "o com \"Olho Paris\" -Cravelhas: Ébano com \"Olho Paris\" -Estojo Térmico: Extra Luxo Retangular -Acessório incluso: Breu UM GRANDE DIFERENCIAL DOS NOSSOS"
+          },
+          "breu": {
+            "status": "included",
+            "evidence": "m \"Olho Paris\" -Estojo Térmico: Extra Luxo Retangular -Acessório incluso: Breu UM GRANDE DIFERENCIAL DOS NOSSOS VIOLINOS, SÃO TODOS AJUSTADOS POR LUTHIER PROFISSIONAL,"
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
+      "observed_at": "2026-12-13T21:52:35.911808+00:00",
+      "data": {
+        "title": "Violino Eagle VE 245 4/4 - Ajustado",
+        "seller": "Musical Cordas",
+        "price": 2099.9,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VE245",
+        "model_profile": {
+          "id": "VE245",
+          "name": "Eagle VE245",
+          "tier": "equivalente",
+          "target": 1300,
+          "pattern": "\\bve[\\s_-]*245\\b",
+          "summary": "Master; construção semelhante, acetinado envelhecido e estojo super luxo.",
+          "spec": "https://eagle.com.br/ve245/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "ie Intermediário – Acabamento Envelhecido Ajustado por Luthier O Violino Eagle Série Intermediário é a escolha ideal para estudantes dedi...",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://www.hpgmusical.com/violino-eagle-ve441-classic-series-44-ve441.html",
+      "url": "https://www.hpgmusical.com/violino-eagle-ve441-classic-series-44-ve441.html",
+      "observed_at": "2026-12-13T21:52:37.728030+00:00",
+      "data": {
+        "title": "Violino Eagle VE441 Classic Series 4/4",
+        "seller": "HPG Musical",
+        "price": 1699.0,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VE441",
+        "model_profile": {
+          "id": "VE441",
+          "name": "Eagle VE441",
+          "tier": "economico",
+          "target": 900,
+          "pattern": "\\bve[\\s_-]*441\\b",
+          "summary": "Pro Series; madeiras sólidas, espelho em ébano e demais componentes Boxwood.",
+          "spec": "https://eagle.com.br/ve441/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": null,
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "iers da HPG Musical. Acompanha estojo luxo retangular, arco, breu e 4 microafinadores cromados."
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "included",
+            "evidence": "ajuste completo realizado por luthiers da HPG Musical. Acompanha estojo luxo retangular, arco, breu e 4 microafinadores cromados."
+          },
+          "breu": {
+            "status": "mentioned_review_required",
+            "evidence": "a HPG Musical. Acompanha estojo luxo retangular, arco, breu e 4 microafinadores cromados."
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "not_confirmed",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
+      "observed_at": "2026-12-13T21:52:39.094000+00:00",
+      "data": {
+        "title": "VIOLINO MICHAEL 4/4 AJUSTADO POR LUTHIER PROFISSIONAL VNM40",
+        "seller": "Marcelo Moreira",
+        "price": 899.1,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "out_of_stock",
+        "condition": "unknown",
+        "model": "VNM40",
+        "model_profile": {
+          "id": "VNM40",
+          "name": "Michael VNM40",
+          "tier": "economico",
+          "target": 800,
+          "pattern": "\\bvnm[\\s_-]*40\\b",
+          "summary": "Tampo spruce sólido; componentes Blackwood, arco, estojo, breu e espaleira de fábrica; confirmar anúncio.",
+          "spec": "https://www.michael.com.br/michael-fullfilment/produto/violino-michael-vnm40"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "VIOLINO MICHAEL 4/4 AJUSTADO POR LUTHIER PROFISSIONAL VNM40 Descubra VIOLINO e outros instrumentos de cordas na Marcelo Moreira Mu",
+          "individual": null,
+          "ready": "POR LUTHIER PROFISSIONAL, VOCÊ VAI RECEBER SEU VIOLINO PRONTO PARA TOCAR!",
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": "ainda mais a percepção musical Traz ainda estandarte, cravelhas, espelho e queixeira resistentes e de otima durabilidade feitos em Blackwood. E um violin",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "a permite tocabilidade mais confortavel. Possui tambem arco com crinal animal DESTAQUES: BREU, ESTOJO TERMICO DE LUXO COM HIGROMETRO E ESPALEIRA! O V"
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "ira em Blackwood - 4 microafinadores fixos - 1 arco de crina animal UM GRANDE DIFERENCIAL DOS NOSSOS VIOLINOS, SÃO TODOS AJUSTADOS POR LUTHIER PROFISSIONAL,"
+          },
+          "estojo": {
+            "status": "mentioned_review_required",
+            "evidence": "e com tocabilidade incrivel. Vem também com espaleira, estojo termico de luxo com higrometro e breu. Adquira o violino Michael VNM e proporcione uma fo"
+          },
+          "breu": {
+            "status": "mentioned_review_required",
+            "evidence": "com espaleira, estojo termico de luxo com higrometro e breu. Adquira o violino Michael VNM e proporcione uma formação musical sólida com um orquestra"
+          },
+          "espaleira": {
+            "status": "mentioned_review_required",
+            "evidence": "expressiva e com tocabilidade incrivel. Vem também com espaleira, estojo termico de luxo com higrometro e breu. Adquira o violino Michael VNM e proporcion"
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
+      "url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
+      "observed_at": "2026-12-13T21:52:42.575813+00:00",
+      "data": {
+        "title": "Violino Michael Ébano VNM49 4/4",
+        "seller": "Sonic Som",
+        "price": 1679.0,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VNM49",
+        "model_profile": {
+          "id": "VNM49",
+          "name": "Michael VNM49",
+          "tier": "comparar",
+          "target": 1100,
+          "pattern": "\\bvnm[\\s_-]*49\\b",
+          "summary": "Tampo spruce maciço, fundo maple flameado, espelho Blackwood; conferir lote e kit.",
+          "spec": "https://www.michael.com.br/michael-fullfilment/produto/violino-michael-vnm49"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": null,
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": "iço em Spruce, faixas em Maple, fundo em Flamed Maple, cravelhas, queixeira e estandarte em Ébano e espelho em Blackwood. Conta com 4 microafinadores indi",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "a estojo térmico retangular com higrômetro, 2 arcos de crina animal, breu e espaleira."
+          },
+          "estojo": {
+            "status": "included",
+            "evidence": "ividuais e acabamento em verniz artesanal envelhecido. Acompanha estojo térmico retangular com higrômetro, 2 arcos de crina animal, breu e espaleira."
+          },
+          "breu": {
+            "status": "mentioned_review_required",
+            "evidence": "co retangular com higrômetro, 2 arcos de crina animal, breu e espaleira."
+          },
+          "espaleira": {
+            "status": "mentioned_review_required",
+            "evidence": "ngular com higrômetro, 2 arcos de crina animal, breu e espaleira."
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "not_confirmed",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "observed_at": "2026-12-13T21:52:53.035191+00:00",
+      "data": {
+        "title": "Violino Eagle 4/4 VK-544 Completo Ajustado Luthier",
+        "seller": "Música Mais Spalla",
+        "price": null,
+        "currency": null,
+        "price_kind": "unknown",
+        "availability": "unknown",
+        "condition": "unknown",
+        "model": "VK544",
+        "model_profile": {
+          "id": "VK544",
+          "name": "Eagle VK544",
+          "tier": "premium",
+          "target": 1500,
+          "pattern": "\\bvk[\\s_-]*544\\b",
+          "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
+          "spec": "https://eagle.com.br/eagle/violinos/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "Violino Eagle 4/4 VK-544 Completo Ajustado Luthier",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
+      "observed_at": "2026-12-13T21:52:55.000195+00:00",
+      "data": {
+        "title": "Violino Eagle 4/4 Vk-644 Completo Ajustado Luthier",
+        "seller": "Música Mais Spalla",
+        "price": null,
+        "currency": null,
+        "price_kind": "unknown",
+        "availability": "unknown",
+        "condition": "unknown",
+        "model": "VK644",
+        "model_profile": {
+          "id": "VK644",
+          "name": "Eagle VK644",
+          "tier": "premium",
+          "target": 1500,
+          "pattern": "\\bvk[\\s_-]*644\\b",
+          "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
+          "spec": "https://eagle.com.br/eagle/violinos/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "Violino Eagle 4/4 Vk-644 Completo Ajustado Luthier",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
+      "observed_at": "2026-12-13T21:52:55.924242+00:00",
+      "data": {
+        "title": "Violino Eagle VE441 4/4",
+        "seller": "Musical Cordas",
+        "price": 1649.9,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VE441",
+        "model_profile": {
+          "id": "VE441",
+          "name": "Eagle VE441",
+          "tier": "economico",
+          "target": 900,
+          "pattern": "\\bve[\\s_-]*441\\b",
+          "summary": "Pro Series; madeiras sólidas, espelho em ébano e demais componentes Boxwood.",
+          "spec": "https://eagle.com.br/ve441/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": null,
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "not_confirmed",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
+      "observed_at": "2026-12-13T21:52:57.093294+00:00",
+      "data": {
+        "title": "Violino Eagle VK-644 - Ajustado",
+        "seller": "Musical Cordas",
+        "price": 2799.9,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VK644",
+        "model_profile": {
+          "id": "VK644",
+          "name": "Eagle VK644",
+          "tier": "premium",
+          "target": 1500,
+          "pattern": "\\bvk[\\s_-]*644\\b",
+          "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
+          "spec": "https://eagle.com.br/eagle/violinos/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "o Violino Eagle VK644 Master Series 4/4 – Ajustado por Luthier + Kit Completo O Eagle VK644 Master Series é um violino de nível avançado, construído com",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
+      "observed_at": "2026-12-13T21:52:58.037075+00:00",
+      "data": {
+        "title": "Violino Eagle VK-544 - Ajustado",
+        "seller": "Musical Cordas",
+        "price": 2994.9,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VK544",
+        "model_profile": {
+          "id": "VK544",
+          "name": "Eagle VK544",
+          "tier": "premium",
+          "target": 1500,
+          "pattern": "\\bvk[\\s_-]*544\\b",
+          "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
+          "spec": "https://eagle.com.br/eagle/violinos/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "o Violino Eagle VK544 Master Series 4/4 – Ajustado por Luthier + Kit Completo O Eagle VK544 Master Series é um violino de nível avançado, construído com",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
+      "observed_at": "2026-12-13T21:52:58.822068+00:00",
+      "data": {
+        "title": "Violino Eagle VE 245 4/4 - Ajustado",
+        "seller": "Musical Cordas",
+        "price": 2099.9,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VE245",
+        "model_profile": {
+          "id": "VE245",
+          "name": "Eagle VE245",
+          "tier": "equivalente",
+          "target": 1300,
+          "pattern": "\\bve[\\s_-]*245\\b",
+          "summary": "Master; construção semelhante, acetinado envelhecido e estojo super luxo.",
+          "spec": "https://eagle.com.br/ve245/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "ie Intermediário – Acabamento Envelhecido Ajustado por Luthier O Violino Eagle Série Intermediário é a escolha ideal para estudantes dedi...",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "observed_at": "2026-12-13T21:52:59.617904+00:00",
+      "data": {
+        "title": "VIOLINO EAGLE VE244 4/4 AJUSTADO POR LUTHIER PROFISSIONAL*",
+        "seller": "Marcelo Moreira",
+        "price": 1349.1,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VE244",
+        "model_profile": {
+          "id": "VE244",
+          "name": "Eagle VE244",
+          "tier": "equivalente",
+          "target": 1200,
+          "pattern": "\\bve[\\s_-]*244\\b",
+          "summary": "Master; abeto e maple sólidos, componentes de ébano, acabamento acetinado.",
+          "spec": "https://eagle.com.br/ve244/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "VIOLINO EAGLE VE244 4/4 AJUSTADO POR LUTHIER PROFISSIONAL* Descubra VIOLINO e outros instrumentos de cordas na Marcelo Moreira Musical",
+          "individual": null,
+          "ready": "POR LUTHIER PROFISSIONAL, VOCÊ VAI RECEBER SEU VIOLINO PRONTO PARA TOCAR!",
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": "de - com aplicação de \"Olho Paris\" no estandarte e nas cravelhas - o que agrega refinamento estético a altura de sua sonoridade, apurada e com ótima proje",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "icro Afinação: 4 Cordas -Acabamento: Verniz brilhante -Arco: Madeira com \"Olho Paris\" e Crina Animal Genuína -Espelho: Ébano -Queixeira: Ébano -Estan"
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "to: Verniz brilhante -Arco: Madeira com \"Olho Paris\" e Crina Animal Genuína -Espelho: Ébano -Queixeira: Ébano -Estandarte: Ébano com \"Olho Paris\" -Cravelhas:"
+          },
+          "estojo": {
+            "status": "mentioned_review_required",
+            "evidence": "o com \"Olho Paris\" -Cravelhas: Ébano com \"Olho Paris\" -Estojo Térmico: Extra Luxo Retangular -Acessório incluso: Breu UM GRANDE DIFERENCIAL DOS NOSSOS"
+          },
+          "breu": {
+            "status": "included",
+            "evidence": "m \"Olho Paris\" -Estojo Térmico: Extra Luxo Retangular -Acessório incluso: Breu UM GRANDE DIFERENCIAL DOS NOSSOS VIOLINOS, SÃO TODOS AJUSTADOS POR LUTHIER PROFISSIONAL,"
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "observed_at": "2026-12-13T21:53:00.934104+00:00",
+      "data": {
+        "title": "VIOLINO EAGLE VE145 AJUSTADO POR LUTHIER PROFISSIONAL*",
+        "seller": "Marcelo Moreira",
+        "price": 1550.0,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "in_stock",
+        "condition": "unknown",
+        "model": "VE145",
+        "model_profile": {
+          "id": "VE145",
+          "name": "Eagle VE145",
+          "tier": "equivalente",
+          "target": 1200,
+          "pattern": "\\bve[\\s_-]*145\\b",
+          "summary": "Master; abeto e maple sólidos, componentes de ébano; brilhante envelhecido.",
+          "spec": "https://eagle.com.br/ve145/"
+        },
+        "size": "unknown",
+        "rating": null,
+        "evidence": {
+          "luthier": "VIOLINO EAGLE VE145 AJUSTADO POR LUTHIER PROFISSIONAL* Descubra VIOLINO e outros instrumentos de cordas na Marcelo Moreira Musical",
+          "individual": null,
+          "ready": "POR LUTHIER PROFISSIONAL, VOCÊ VAI RECEBER SEU VIOLINO PRONTO PARA TOCAR!",
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": "de - com aplicação de \"Olho Paris\" no estandarte e nas cravelhas - e acabamento requintado com verniz acetinado que passa por processo adicional de \"envel",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "aris\" Queixeira Ébano Cravelhas Ébano com \"Olho Paris\" Arco Octogonal com \"Olho Paris\" e crina animal genuína Estojo Térmico Super Luxo Retangular Ac"
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "ano com \"Olho Paris\" Arco Octogonal com \"Olho Paris\" e crina animal genuína Estojo Térmico Super Luxo Retangular Acessório incluso Breu Fundo Maple Laterais"
+          },
+          "estojo": {
+            "status": "mentioned_review_required",
+            "evidence": "Arco Octogonal com \"Olho Paris\" e crina animal genuína Estojo Térmico Super Luxo Retangular Acessório incluso Breu Fundo Maple Laterais Maple Braço Map"
+          },
+          "breu": {
+            "status": "included",
+            "evidence": "na animal genuína Estojo Térmico Super Luxo Retangular Acessório incluso Breu Fundo Maple Laterais Maple Braço Maple Micro Afinação 4 Cordas Acabamento Verniz brilhant"
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "search",
+      "status": "not_configured",
+      "detail": "BRAVE_SEARCH_API_KEY absent; direct URLs and configured lists still run"
+    },
+    {
+      "type": "mercado_api",
+      "status": "not_configured",
+      "detail": "MELI_ACCESS_TOKEN absent; official API not queried"
+    },
+    {
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
+      "type": "product",
+      "at": "2026-12-13T21:52:25.665800+00:00",
+      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
+      "http_last_modified": null,
+      "sha256": "f84917c3434bb3069be544488645c232e5578a0910d5c6c297cff934a5adf190",
+      "status": "partial",
+      "detail": "Product found but no unambiguous published price"
+    },
+    {
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
+      "type": "product",
+      "at": "2026-12-13T21:52:29.155302+00:00",
+      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
+      "http_last_modified": null,
+      "sha256": "d62b40b28e798b59e0e11a20c9bdc083a752724ed912373a28606efb987cdf2a",
+      "status": "partial",
+      "detail": "Product found but no unambiguous published price"
+    },
+    {
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
+      "type": "product",
+      "at": "2026-12-13T21:52:30.911183+00:00",
+      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
+      "http_last_modified": null,
+      "sha256": "a67fb5e5d6064d63b5e281747484f2d248851df6ad7e8d063f90efe7ff4a786f",
+      "status": "partial",
+      "detail": "Product found but no unambiguous published price"
+    },
+    {
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
+      "type": "product",
+      "at": "2026-12-13T21:52:32.697889+00:00",
+      "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
+      "http_last_modified": null,
+      "sha256": "f9cf49165bd28428ad48caba7a76a6de127553009a6edc084dafa0420dd69c2c",
+      "status": "ok"
+    },
+    {
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
+      "type": "product",
+      "at": "2026-12-13T21:52:34.284722+00:00",
+      "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
+      "http_last_modified": null,
+      "sha256": "44c1a8206b9c385c39ff8547b43f5da8a08432aef8bf56896a02056323ea54dc",
+      "status": "ok"
+    },
+    {
+      "url": "https://www.hpgmusical.com/violino-eagle-ve441-classic-series-44-ve441.html",
+      "type": "product",
+      "at": "2026-12-13T21:52:35.911827+00:00",
+      "final_url": "https://www.hpgmusical.com/violino-eagle-ve441-classic-series-44-ve441.html",
+      "http_last_modified": null,
+      "sha256": "3fe1a4a6a30b5625cad96bd390fda1dbe06b57598e164f3f40b36a04c8c9e5e9",
+      "status": "ok"
+    },
+    {
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
+      "type": "product",
+      "at": "2026-12-13T21:52:37.728049+00:00",
+      "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
+      "http_last_modified": null,
+      "sha256": "bd862b56e358dc7cb47f5e9123717939272cad928ca7282332ce45a9c4902afd",
+      "status": "ok"
+    },
+    {
+      "url": "https://www.cadenzza.com.br/cordas/violino/violino-44-michael-vnm40-madeira-macica",
+      "type": "product",
+      "at": "2026-12-13T21:52:39.094017+00:00",
+      "status": "error",
+      "detail": "robots.txt unavailable or restricted: HTTP 403",
+      "attempts": 1,
+      "category": "robots",
+      "http_status": null
+    },
+    {
+      "url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
+      "type": "product",
+      "at": "2026-12-13T21:52:39.881511+00:00",
+      "final_url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
+      "http_last_modified": "Sat, 12 Dec 2026 20:17:43 GMT",
+      "sha256": "b42b232039041fcf8536be147c31a550b6122d4c1bd6d5f99a7fe033e318b9c4",
+      "status": "ok"
+    },
+    {
+      "url": "https://www.sosom.com.br/corda/violino/violino-michael-vnm49-44",
+      "type": "product",
+      "at": "2026-12-13T21:52:42.575831+00:00",
+      "status": "error",
+      "detail": "robots.txt unavailable or restricted: HTTP 403",
+      "attempts": 1,
+      "category": "robots",
+      "http_status": null
+    },
+    {
+      "url": "https://musicamais.com.br/categoria-produto/cordas-eruditas/violinos/",
+      "type": "listing",
+      "at": "2026-12-13T21:52:43.039478+00:00",
+      "final_url": "https://musicamais.com.br/categoria-produto/cordas-eruditas/violinos/",
+      "http_last_modified": null,
+      "sha256": "9dbe8574801b1ee1991a65baa8c886b183670d1b7b71d8b98cca8a669f999ecb",
+      "discovered": 5,
+      "status": "ok"
+    },
+    {
+      "url": "https://musicalcordas.com.br/violinos/",
+      "type": "listing",
+      "at": "2026-12-13T21:52:45.703719+00:00",
+      "final_url": "https://musicalcordas.com.br/violinos/",
+      "http_last_modified": null,
+      "sha256": "68bfe7b70f756629216027b01e1ebae04b5a4d6143e60e72aaef7708f2eaaca8",
+      "discovered": 4,
+      "status": "ok"
+    },
+    {
+      "url": "https://marcelomoreiramusical.com.br/instrumentos-de-cordas/violino",
+      "type": "listing",
+      "at": "2026-12-13T21:52:47.174668+00:00",
+      "final_url": "https://marcelomoreiramusical.com.br/instrumentos-de-cordas/violino",
+      "http_last_modified": null,
+      "sha256": "9c616e3b949c7518c9128ea9bc873bda27d6cfab7023cb1bdc850f35a4a619f2",
+      "discovered": 2,
+      "status": "ok"
+    },
+    {
+      "url": "https://www.lpinstrumentosmusicais.com.br/violino",
+      "type": "listing",
+      "at": "2026-12-13T21:52:48.020945+00:00",
+      "status": "error",
+      "detail": "robots.txt unavailable or restricted: HTTP 403",
+      "attempts": 1,
+      "category": "robots",
+      "http_status": null
+    },
+    {
+      "url": "https://lista.mercadolivre.com.br/violino-eagle-ve145",
+      "type": "listing",
+      "at": "2026-12-13T21:52:48.142547+00:00",
+      "status": "error",
+      "detail": "robots.txt disallows collection",
+      "attempts": 1,
+      "category": "robots",
+      "http_status": null
+    },
+    {
+      "url": "https://shopee.com.br/search?keyword=violino%20eagle%20ve244%20luthier",
+      "type": "listing",
+      "at": "2026-12-13T21:52:49.364320+00:00",
+      "final_url": "https://shopee.com.br/search?keyword=violino%20eagle%20ve244%20luthier",
+      "http_last_modified": null,
+      "sha256": "3f9003c0b0cf0eefd60dc31cc9376b38b95c099e3834cd42e5ad173fcb3b68db",
+      "discovered": 0,
+      "status": "empty_unverified",
+      "detail": "No extractable matching links; not proof of no offers"
+    },
+    {
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "type": "product",
+      "at": "2026-12-13T21:52:50.360975+00:00",
+      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "http_last_modified": null,
+      "sha256": "97885bd28c869c64563c768c0b02c2d1288efa0e2e8e153c26fa660817859202",
+      "status": "partial",
+      "detail": "Product found but no unambiguous published price"
+    },
+    {
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
+      "type": "product",
+      "at": "2026-12-13T21:52:53.035212+00:00",
+      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
+      "http_last_modified": null,
+      "sha256": "a2098e171c3629e7765566d94174bda06e30ba630fb33ebb6d513e850d4ecf57",
+      "status": "partial",
+      "detail": "Product found but no unambiguous published price"
+    },
+    {
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
+      "type": "product",
+      "at": "2026-12-13T21:52:55.000216+00:00",
+      "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
+      "http_last_modified": null,
+      "sha256": "f81594e09e8117fd7a608cdde2ec60bb1efa88b20541f2321e660cd07f4b9229",
+      "status": "ok"
+    },
+    {
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
+      "type": "product",
+      "at": "2026-12-13T21:52:55.924260+00:00",
+      "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
+      "http_last_modified": null,
+      "sha256": "3b24b1f9ba563cd3dc7fb56bf5ce66eca457a46ed9289d48ceb8d83a13250bbf",
+      "status": "ok"
+    },
+    {
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
+      "type": "product",
+      "at": "2026-12-13T21:52:57.093312+00:00",
+      "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
+      "http_last_modified": null,
+      "sha256": "73afd4032956314a2a892e106dc170c34031e4505e2d045db375ee9eeacb821c",
+      "status": "ok"
+    },
+    {
+      "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
+      "type": "product",
+      "at": "2026-12-13T21:52:58.037092+00:00",
+      "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
+      "http_last_modified": null,
+      "sha256": "44c1a8206b9c385c39ff8547b43f5da8a08432aef8bf56896a02056323ea54dc",
+      "status": "ok"
+    },
+    {
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "type": "product",
+      "at": "2026-12-13T21:52:58.822087+00:00",
+      "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "http_last_modified": null,
+      "sha256": "f9cf49165bd28428ad48caba7a76a6de127553009a6edc084dafa0420dd69c2c",
+      "status": "ok"
+    },
+    {
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "type": "product",
+      "at": "2026-12-13T21:52:59.617923+00:00",
+      "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
+      "http_last_modified": null,
+      "sha256": "bf1418b335d94f0d11fa86f5b88500b1363f5c13786aba8518c15cb67fb1b274",
+      "status": "ok"
+    }
+  ],
+  "references": [],
+  "models": [
+    {
+      "id": "VE145",
+      "name": "Eagle VE145",
+      "tier": "equivalente",
+      "target": 1200,
+      "pattern": "\\bve[\\s_-]*145\\b",
+      "summary": "Master; abeto e maple sólidos, componentes de ébano; brilhante envelhecido.",
+      "spec": "https://eagle.com.br/ve145/"
+    },
+    {
+      "id": "VE244",
+      "name": "Eagle VE244",
+      "tier": "equivalente",
+      "target": 1200,
+      "pattern": "\\bve[\\s_-]*244\\b",
+      "summary": "Master; abeto e maple sólidos, componentes de ébano, acabamento acetinado.",
+      "spec": "https://eagle.com.br/ve244/"
+    },
+    {
+      "id": "VE245",
+      "name": "Eagle VE245",
+      "tier": "equivalente",
+      "target": 1300,
+      "pattern": "\\bve[\\s_-]*245\\b",
+      "summary": "Master; construção semelhante, acetinado envelhecido e estojo super luxo.",
+      "spec": "https://eagle.com.br/ve245/"
+    },
+    {
+      "id": "VK544",
+      "name": "Eagle VK544",
+      "tier": "premium",
+      "target": 1500,
+      "pattern": "\\bvk[\\s_-]*544\\b",
+      "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
+      "spec": "https://eagle.com.br/eagle/violinos/"
+    },
+    {
+      "id": "VK644",
+      "name": "Eagle VK644",
+      "tier": "premium",
+      "target": 1500,
+      "pattern": "\\bvk[\\s_-]*644\\b",
+      "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
+      "spec": "https://eagle.com.br/eagle/violinos/"
+    },
+    {
+      "id": "VNM49",
+      "name": "Michael VNM49",
+      "tier": "comparar",
+      "target": 1100,
+      "pattern": "\\bvnm[\\s_-]*49\\b",
+      "summary": "Tampo spruce maciço, fundo maple flameado, espelho Blackwood; conferir lote e kit.",
+      "spec": "https://www.michael.com.br/michael-fullfilment/produto/violino-michael-vnm49"
+    },
+    {
+      "id": "STENTOR1500",
+      "name": "Stentor Student II",
+      "tier": "comparar",
+      "target": 1300,
+      "pattern": "\\bstentor.{0,45}(?:student\\s*(?:ii|2)\\b|1500\\b)",
+      "summary": "Madeiras maciças, kit de estudo; verificar vendedor nacional, frete e regulagem.",
+      "spec": "https://www.stentor-music.com/products/stentor-student-ii-violin-outfit-1500.html"
+    },
+    {
+      "id": "VE441",
+      "name": "Eagle VE441",
+      "tier": "economico",
+      "target": 900,
+      "pattern": "\\bve[\\s_-]*441\\b",
+      "summary": "Pro Series; madeiras sólidas, espelho em ébano e demais componentes Boxwood.",
+      "spec": "https://eagle.com.br/ve441/"
+    },
+    {
+      "id": "VNM40",
+      "name": "Michael VNM40",
+      "tier": "economico",
+      "target": 800,
+      "pattern": "\\bvnm[\\s_-]*40\\b",
+      "summary": "Tampo spruce sólido; componentes Blackwood, arco, estojo, breu e espaleira de fábrica; confirmar anúncio.",
+      "spec": "https://www.michael.com.br/michael-fullfilment/produto/violino-michael-vnm40"
+    }
+  ],
+  "metrics": {
+    "observations": 16,
+    "prices": 11,
+    "available": 10,
+    "errors": 4
+  }
+}
