@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "monitor": "violino",
+  "date": "2026-12-13",
+  "run_at": "2026-12-13T16:43:19.476943+00:00",
+  "status": "partial",
+  "observations": [
+    {
+      "source_url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
+      "url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
+      "observed_at": "2026-12-13T16:43:07.318554+00:00",
+      "data": {
+        "title": "Violino Eagle Ve 144 C/ Case Completo - Ajustado e Revisado Por Luthier",
+        "seller": "Prelude Music Center",
+        "price": 1229.99,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "out_of_stock",
+        "condition": "unknown",
+        "evidence": {
+          "luthier": "agle Ve 144 C/ Case Completo - Ajustado e Revisado Por Luthier O segredo da construção de um bom instrumento de série, além do uso de madeiras e compone",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": "de – com aplicação de “Olho Paris” no estandarte e nas cravelhas – o que agrega refinamento estético a altura de sua sonoridade, apurada e com ótima proje",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "le Micro Afinação 4 Cordas Acabamento Verniz brilhante Arco Madeira com “Olho Paris” e Crina Animal Genuína Espelho Ébano Queixeira Ébano Estandarte"
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "mento Verniz brilhante Arco Madeira com “Olho Paris” e Crina Animal Genuína Espelho Ébano Queixeira Ébano Estandarte Ébano com “Olho Paris” Cravelhas Ébano c"
+          },
+          "estojo": {
+            "status": "mentioned_review_required",
+            "evidence": "bano com “Olho Paris” Cravelhas Ébano com “Olho Paris” Estojo Térmico Extra Luxo Retangular Acessório incluso Breu O segredo da construção de um bom in"
+          },
+          "breu": {
+            "status": "mentioned_review_required",
+            "evidence": "Estojo Térmico Extra Luxo Retangular Acessório incluso Breu O segredo da construção de um bom instrumento de série, além do uso de madeiras e compone"
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
+      "observed_at": "2026-12-13T16:43:08.638875+00:00",
+      "data": {
+        "title": "VIOLINO EAGLE VE144 AJUSTADO POR LUTHIER PROFISSIONAL*",
+        "seller": "Marcelo Moreira",
+        "price": 1406.99,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "out_of_stock",
+        "condition": "unknown",
+        "evidence": {
+          "luthier": "VIOLINO EAGLE VE144 AJUSTADO POR LUTHIER PROFISSIONAL* Descubra VIOLINO e outros instrumentos de cordas na Marcelo Moreira Musical",
+          "individual": null,
+          "ready": "POR LUTHIER PROFISSIONAL, VOCÊ VAI RECEBER SEU VIOLINO PRONTO PARA TOCAR!",
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": "de - com aplicação de \"Olho Paris\" no estandarte e nas cravelhas - o que agrega refinamento estético a altura de sua sonoridade, apurada e com ótima proje",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "icro Afinação 4 Cordas Acabamento (Finish) Envernizado Arco Madeira com Olho Paris e Crina Animal Genuína Estojo Térmico (Thermal Case) Extra Luxo Re"
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "nto (Finish) Envernizado Arco Madeira com Olho Paris e Crina Animal Genuína Estojo Térmico (Thermal Case) Extra Luxo Retangular Espelho Ébano Queixeira Ébano"
+          },
+          "estojo": {
+            "status": "mentioned_review_required",
+            "evidence": "ado Arco Madeira com Olho Paris e Crina Animal Genuína Estojo Térmico (Thermal Case) Extra Luxo Retangular Espelho Ébano Queixeira Ébano Estandarte Éba"
+          },
+          "breu": {
+            "status": "mentioned_review_required",
+            "evidence": "Ébano Queixeira Ébano Estandarte Ébano Cravelhas Ébano Breu UM GRANDE DIFERENCIAL DOS NOSSOS VIOLINOS, SÃO TODOS AJUSTADOS POR LUTHIER PROFISSIONAL,"
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
+      "source_url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
+      "url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
+      "observed_at": "2026-12-13T16:43:11.335984+00:00",
+      "data": {
+        "title": "Violino 4/4 Eagle VE144 Ajustado Completo(Cordas M.Calixto)",
+        "seller": "Virtude Musical",
+        "price": 1890.9,
+        "currency": "BRL",
+        "price_kind": "published_structured_offer",
+        "availability": "out_of_stock",
+        "condition": "unknown",
+        "evidence": {
+          "luthier": "nde à sua sonoridade superior. Ajustes Realizados pelo Luthier: Cravelhas: Ajustadas e lubrificadas com Peg Paste para garantir maior estabilidade. Pest",
+          "individual": null,
+          "ready": null,
+          "cavalete": "ltura e canal das cordas para melhorar a tocabilidade. Cavalete: Ajustado em altura, pés e ângulo para uma resposta sonora ideal. Proteção de couro: Apli",
+          "pestana": "icadas com Peg Paste para garantir maior estabilidade. Pestana: Ajuste de altura e canal das cordas para melhorar a tocabilidade. Cavalete: Ajustado em",
+          "alma": "brificados com lápis grafite para suavizar a execução. Alma: Ajuste do tamanho e posição correta para otimizar o som. Novas cordas: Mauro Calixto, pr",
+          "cravelhas": "ade, com aplicação de “Olho Paris” no estandarte e nas cravelhas, conferem ao instrumento um refinamento estético que corresponde à sua sonoridade superio",
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "mentioned_review_required",
+            "evidence": "4 cordas Queixeira: Ébano Acabamento: Verniz Brilhante Arco: Madeira com “Olho Paris” e Crina Animal Genuína Estojo: Térmico Extra Luxo Retangular Ac"
+          },
+          "crina": {
+            "status": "mentioned_review_required",
+            "evidence": "nto: Verniz Brilhante Arco: Madeira com “Olho Paris” e Crina Animal Genuína Estojo: Térmico Extra Luxo Retangular Acessório Incluso: Breu Garantia: 90 dias c"
+          },
+          "estojo": {
+            "status": "mentioned_review_required",
+            "evidence": "Arco: Madeira com “Olho Paris” e Crina Animal Genuína Estojo: Térmico Extra Luxo Retangular Acessório Incluso: Breu Garantia: 90 dias contra defeitos"
+          },
+          "breu": {
+            "status": "mentioned_review_required",
+            "evidence": "tojo: Térmico Extra Luxo Retangular Acessório Incluso: Breu Garantia: 90 dias contra defeitos de fabricação. Imagens: Ilustrativas Compre o Violino E"
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "mentioned_review_required",
+            "evidence": "o e posição correta para otimizar o som. Novas cordas: Mauro Calixto, proporcionando um som aveludado e consistente. Especificações Técnicas do Violino VE 144"
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "type": "search",
+      "status": "not_configured",
+      "detail": "BRAVE_SEARCH_API_KEY absent; direct URLs and configured lists still run"
+    },
+    {
+      "url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
+      "type": "product",
+      "at": "2026-12-13T16:43:03.303773+00:00",
+      "final_url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
+      "http_last_modified": null,
+      "sha256": "4f7b3e810a986cad7c3278028b23494c6f4fe6e923816346f9bb2ae077b33433",
+      "status": "ok"
+    },
+    {
+      "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
+      "type": "product",
+      "at": "2026-12-13T16:43:07.318574+00:00",
+      "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
+      "http_last_modified": null,
+      "sha256": "863e10c285babbe185cd2dbd3e7d7c2375ac563dfb8226fc9b7124dcdd0d3307",
+      "status": "ok"
+    },
+    {
+      "url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
+      "type": "product",
+      "at": "2026-12-13T16:43:08.638893+00:00",
+      "final_url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
+      "http_last_modified": null,
+      "sha256": "d56ed8da1d928bfc8b0334fed4fc700a5dce217d93d13970c1aa39faf3900125",
+      "status": "ok"
+    },
+    {
+      "url": "https://meli.la/2daeB8w",
+      "type": "product",
+      "at": "2026-12-13T16:43:11.336005+00:00",
+      "status": "error",
+      "detail": "robots.txt disallows collection",
+      "attempts": 1
+    },
+    {
+      "url": "https://br.shp.ee/BwLDxViG",
+      "type": "product",
+      "at": "2026-12-13T16:43:13.331437+00:00",
+      "status": "error",
+      "detail": "robots.txt unavailable or restricted: HTTP 307",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/violino-eagle-44--ajustado-luthier-ve-144-ebano/up/MLBU1964509729",
+      "type": "product",
+      "at": "2026-12-13T16:43:13.520270+00:00",
+      "status": "error",
+      "detail": "robots.txt disallows collection",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/violino-eagle-44--ajustado-luthier-ve-144-ebano--espaleira/up/MLBU1975111446",
+      "type": "product",
+      "at": "2026-12-13T16:43:14.295267+00:00",
+      "status": "error",
+      "detail": "robots.txt disallows collection",
+      "attempts": 1
+    },
+    {
+      "url": "https://lista.mercadolivre.com.br/violino-eagle-ve-144",
+      "type": "listing",
+      "at": "2026-12-13T16:43:15.087142+00:00",
+      "status": "error",
+      "detail": "robots.txt disallows collection",
+      "attempts": 1
+    },
+    {
+      "url": "https://preludemusical.com.br/?s=VE144&post_type=product",
+      "type": "listing",
+      "at": "2026-12-13T16:43:16.172279+00:00",
+      "final_url": "https://preludemusical.com.br/?s=VE144&post_type=product",
+      "http_last_modified": null,
+      "sha256": "db2a3cab8a3fcd5405d5faa9703ae7993ed6e039dfdc5c7c42eefe26ae3b3ef8",
+      "discovered": 0,
+      "status": "ok"
+    },
+    {
+      "url": "https://shopee.com.br/search?keyword=eagle%20ve144%20luthier",
+      "type": "listing",
+      "at": "2026-12-13T16:43:18.421400+00:00",
+      "final_url": "https://shopee.com.br/search?keyword=eagle%20ve144%20luthier",
+      "http_last_modified": null,
+      "sha256": "3f9003c0b0cf0eefd60dc31cc9376b38b95c099e3834cd42e5ad173fcb3b68db",
+      "discovered": 0,
+      "status": "ok"
+    }
+  ],
+  "references": [
+    {
+      "date": "2026-12-09",
+      "url": "https://meli.la/2daeB8w",
+      "price": 1339.99,
+      "provenance": "user_reported",
+      "note": "À vista com cupom; não verificado"
+    },
+    {
+      "date": "2026-12-10",
+      "url": "https://br.shp.ee/BwLDxViG",
+      "price": 1109.0,
+      "provenance": "user_reported",
+      "note": "Prelude na Shopee; não verificado"
+    }
+  ]
+}
