@@ -49,3 +49,14 @@ class TestEngine(unittest.TestCase):
         h=HTML.replace(b'</body>',b'<div class="purchase">R$ 1.099,00 via Pix</div></body>')
         self.assertEqual(extract_product(h,CFG,{'purchase_selectors':['.purchase']})['pix_price'],1099)
         self.assertIsNone(extract_product(h,CFG,{})['pix_price'])
+
+    def test_alternative_model_size_and_rating(self):
+        cfg=yaml.safe_load((ROOT/'monitors/violino_alternativas.yaml').read_text(encoding='utf-8'))
+        h=HTML.replace(b'VE144',b'VE145').replace(b'"offers":',b'"aggregateRating":{"ratingValue":4.7,"reviewCount":12},"offers":')
+        d=extract_product(h,cfg,{})
+        self.assertEqual(d['model'],'VE145')
+        self.assertEqual(d['size'],'4/4')
+        self.assertEqual(d['rating']['count'],12)
+        self.assertEqual(d['qualification'],'candidate')
+        with self.assertRaises(ValueError):
+            extract_product(h.replace(b'4/4',b'3/4'),cfg,{})

@@ -180,12 +180,29 @@ def extract_product(body, cfg, source):
     accessories={}
     for name,pat in pc.get('accessories',{}).items():
         accessories[name]=explicit_accessory(title+' '+desc,pat)
+    model = next((m for m in cfg.get('models',[]) if re.search(m['pattern'],title,re.I)),None)
+    if cfg.get('models') and not model:
+        raise ValueError('model identity not confirmed')
+    size = '4/4' if re.search(r'(?<!\d)4\s*[/_-]\s*4(?!\d)|\btamanho\s+inteiro\b',title+' '+desc,re.I) else 'unknown'
+    if pc.get('require_full_size') and re.search(r'(?<!\d)(?:1\s*/\s*[248]|3\s*/\s*4|7\s*/\s*8)(?!\d)',title,re.I):
+        raise ValueError('fractional-size violin excluded')
+    if pc.get('require_full_size') and not re.search(r'\bviolino\b|\bviolin\b',title,re.I):
+        raise ValueError('instrument type not confirmed')
+    rating = product.get('aggregateRating') or {}
+    if not isinstance(rating,dict): rating={}
+    try:
+        score=float(rating.get('ratingValue'))
+        count=int(rating.get('reviewCount') or rating.get('ratingCount'))
+        best=float(rating.get('bestRating',5))
+        review_data={'value':score,'count':count,'best':best,'provenance':'listing_structured_aggregate'} if 0<score<=best and count>0 else None
+    except (ValueError,TypeError,OverflowError):
+        review_data=None
     seller=offer.get('seller')
     if isinstance(seller,dict): seller=seller.get('name')
     return {'title':title,'seller':compact(seller or source.get('seller')) or None,'price':price,'currency':currency,
             'price_kind':price_kind, 'availability':availability,
             'condition':str(offer.get('itemCondition') or product.get('itemCondition') or 'unknown').split('/')[-1],
-            'evidence':checks,'accessories':accessories,'pix_price':pix_price,'coupon':None,'shipping':None,'total':None,'delivery':None,
+            'model':model['id'] if model else None,'model_profile':model,'size':size,'rating':review_data,'evidence':checks,'accessories':accessories,'pix_price':pix_price,'coupon':None,'shipping':None,'total':None,'delivery':None,
             'luthier_status':'pending_review' if checks.get('luthier') else 'not_confirmed','qualification':'candidate',
             'notes':['Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed.']}
 
@@ -326,7 +343,7 @@ def persist(cfg,rows,events,out):
     prices=[r for r in rows if r['data'].get('price') is not None]
     incomplete=[e for e in events if e.get('status')!='ok']
     status='failed' if not rows or (cfg.get('product') and not prices) else 'partial' if incomplete else 'ok'
-    r={'schema':1,'monitor':cfg['id'],'name':cfg.get('name',cfg['id']),'date':date,'run_at':stamp,'status':status,'observations':rows,'events':events,'references':cfg.get('references',[]),'metrics':{'observations':len(rows),'prices':len(prices),'available':sum(x['data'].get('availability')=='in_stock' for x in rows),'errors':sum(x.get('status')=='error' for x in events)}}
+    r={'schema':1,'monitor':cfg['id'],'name':cfg.get('name',cfg['id']),'date':date,'run_at':stamp,'status':status,'observations':rows,'events':events,'references':cfg.get('references',[]),'models':cfg.get('models',[]),'metrics':{'observations':len(rows),'prices':len(prices),'available':sum(x['data'].get('availability')=='in_stock' for x in rows),'errors':sum(x.get('status')=='error' for x in events)}}
     (out/'latest.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     with (out/'history.jsonl').open('a',encoding='utf-8') as f: f.write(json.dumps(r,ensure_ascii=False)+'\n')
     cols=['date','run_at','status','url','seller','title','price','currency','availability','condition','qualification','luthier_status','espaleira','shipping','pix_price','coupon']

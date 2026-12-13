@@ -1,0 +1,17 @@
+name: Monitor - Violinos alternativos
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 13 * * *'
+  push:
+    paths:
+      - 'monitors/violino_alternativas.yaml'
+      - '.github/workflows/violino_alternativas.yml'
+permissions:
+  contents: write
+jobs:
+  collect:
+    uses: ./.github/workflows/collect.yml
+    with:
+      monitor: violino_alternativas
+    secrets: inherit

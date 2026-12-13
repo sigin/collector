@@ -1,0 +1,93 @@
+id: violino_alternativas
+name: Violinos 4/4 — oportunidades secundárias
+timezone: America/Sao_Paulo
+max_requests: 35
+allowed_domains:
+  - preludemusical.com.br
+  - marcelomoreiramusical.com.br
+  - virtudemusical.com.br
+  - mercadolivre.com.br
+  - mercadolibre.com
+  - meli.la
+  - shopee.com.br
+  - shp.ee
+  - musicalcordas.com.br
+  - eimusica.com.br
+  - querouminstrumento.com.br
+  - leimar.com.br
+  - musicalbras.com.br
+  - miyatamusic.com.br
+  - mundomax.com.br
+  - musicamais.com.br
+  - hpgmusical.com
+  - cadenzza.com.br
+  - lpinstrumentosmusicais.com.br
+  - sonicsom.com.br
+  - sosom.com.br
+  - rainhamusical.com.br
+search_queries:
+  - Eagle VE145 VE244 VE245 ajustado luthier 4/4 Brasil
+  - Eagle VK544 VK644 violino 4/4 ajustado luthier promoção
+  - Michael VNM49 VNM40 violino ajustado luthier 4/4
+  - Stentor Student II 4/4 ajustado luthier Brasil
+  - Eagle VE441 4/4 ajuste individual luthier oferta
+  - violino 4/4 Eagle VE145 VE244 VE245 Shopee Mercado Livre ajustado
+mercado_queries:
+  - Eagle VE145 VE244 VE245 violino
+  - Eagle VK544 VK644 violino
+  - Michael VNM49 VNM40 violino
+  - Stentor Student II violino
+product:
+  title_regex: '(?:\b(?:eagle.{0,75}v[ek][\s_-]*(?:145|244|245|441|544|644)|v[ek][\s_-]*(?:145|244|245|441|544|644).{0,75}eagle|michael.{0,75}vnm[\s_-]*(?:40|49)|vnm[\s_-]*(?:40|49).{0,75}michael|stentor.{0,45}(?:student\s*(?:ii|2)|1500))\b)'
+  require_full_size: true
+  currency: BRL
+  description_selectors: ['.woocommerce-product-details__short-description', '#tab-description', '.product-description', '.js-product-description', '.ui-pdp-description__content']
+  evidence:
+    luthier: '\b(?:luthier|luteria|lutheria)\b'
+    individual: 'cada instrumento|cada violino|individualmente|ajuste individual'
+    ready: 'pronto para tocar|pronto para uso|antes do envio'
+    cavalete: '\bcavalete\b'
+    pestana: '\bpestana\b'
+    alma: '\balma\b'
+    cravelhas: '\bcravelhas\b'
+    altura_cordas: 'altura das cordas|altura de cordas'
+    teste: 'testado|teste de afinação'
+  accessories:
+    arco: '\barco\b'
+    crina: 'crina (?:animal|sintética|natural)'
+    estojo: '\b(?:estojo|case)\b'
+    breu: '\b(?:breu|resina)\b'
+    espaleira: '\b(?:espaleira|spaldeira|apoio de ombro|shoulder rest)\b'
+    afinador: '\bafinador (?:digital|cromático|eletrônico)\b'
+    metronomo: '\bmetr[oô]nomo\b'
+    estante: 'estante de partitura|suporte de partitura'
+    surdina: '\bsurdina\b'
+    cordas: 'cordas originais|Mauro Calixto|D.Addario|Alphayue|Erudithus'
+    cordas_reserva: 'cordas (?:de )?reserva|cordas extras'
+models:
+  - {"id":"VE145","name":"Eagle VE145","tier":"equivalente","target":1200,"pattern":"\\bve[\\s_-]*145\\b","summary":"Master; abeto e maple sólidos, componentes de ébano; brilhante envelhecido.","spec":"https://eagle.com.br/ve145/"}
+  - {"id":"VE244","name":"Eagle VE244","tier":"equivalente","target":1200,"pattern":"\\bve[\\s_-]*244\\b","summary":"Master; abeto e maple sólidos, componentes de ébano, acabamento acetinado.","spec":"https://eagle.com.br/ve244/"}
+  - {"id":"VE245","name":"Eagle VE245","tier":"equivalente","target":1300,"pattern":"\\bve[\\s_-]*245\\b","summary":"Master; construção semelhante, acetinado envelhecido e estojo super luxo.","spec":"https://eagle.com.br/ve245/"}
+  - {"id":"VK544","name":"Eagle VK544","tier":"premium","target":1500,"pattern":"\\bvk[\\s_-]*544\\b","summary":"Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.","spec":"https://eagle.com.br/eagle/violinos/"}
+  - {"id":"VK644","name":"Eagle VK644","tier":"premium","target":1500,"pattern":"\\bvk[\\s_-]*644\\b","summary":"Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.","spec":"https://eagle.com.br/eagle/violinos/"}
+  - {"id":"VNM49","name":"Michael VNM49","tier":"comparar","target":1100,"pattern":"\\bvnm[\\s_-]*49\\b","summary":"Tampo spruce maciço, fundo maple flameado, espelho Blackwood; conferir lote e kit.","spec":"https://www.michael.com.br/michael-fullfilment/produto/violino-michael-vnm49"}
+  - {"id":"STENTOR1500","name":"Stentor Student II","tier":"comparar","target":1300,"pattern":"\\bstentor.{0,45}(?:student\\s*(?:ii|2)\\b|1500\\b)","summary":"Madeiras maciças, kit de estudo; verificar vendedor nacional, frete e regulagem.","spec":"https://www.stentor-music.com/products/stentor-student-ii-violin-outfit-1500.html"}
+  - {"id":"VE441","name":"Eagle VE441","tier":"economico","target":900,"pattern":"\\bve[\\s_-]*441\\b","summary":"Pro Series; madeiras sólidas, espelho em ébano e demais componentes Boxwood.","spec":"https://eagle.com.br/ve441/"}
+  - {"id":"VNM40","name":"Michael VNM40","tier":"economico","target":800,"pattern":"\\bvnm[\\s_-]*40\\b","summary":"Tampo spruce sólido; componentes Blackwood, arco, estojo, breu e espaleira de fábrica; confirmar anúncio.","spec":"https://www.michael.com.br/michael-fullfilment/produto/violino-michael-vnm40"}
+sources:
+  - {"type":"product","url":"https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/","seller":"Música Mais Spalla","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/","seller":"Música Mais Spalla","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/","seller":"Música Mais Spalla","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/","seller":"Marcelo Moreira Musical","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/","seller":"Musical Cordas","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://www.hpgmusical.com/violino-eagle-ve441-classic-series-44-ve441.html","seller":"HPG Musical","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/","seller":"Marcelo Moreira Musical","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://www.cadenzza.com.br/cordas/violino/violino-44-michael-vnm40-madeira-macica","seller":"Cadenzza","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://sonicsom.com.br/violino-michael-4-4-vnm49","seller":"Sonic Som","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"product","url":"https://www.sosom.com.br/corda/violino/violino-michael-vnm49-44","seller":"Só Som","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
+  - {"type":"listing","url":"https://musicamais.com.br/categoria-produto/cordas-eruditas/violinos/","link_regex":"/produto/","limit":5,"seller":"Música Mais Spalla"}
+  - {"type":"listing","url":"https://musicalcordas.com.br/violinos/","link_regex":"/produtos/","limit":5,"seller":"Musical Cordas"}
+  - {"type":"listing","url":"https://marcelomoreiramusical.com.br/instrumentos-de-cordas/violino","link_regex":"/produtos/","limit":5,"seller":"Marcelo Moreira Musical"}
+  - {"type":"listing","url":"https://www.lpinstrumentosmusicais.com.br/violino","link_regex":"violino","limit":5,"seller":"LP Instrumentos"}
+  - {"type":"listing","url":"https://lista.mercadolivre.com.br/violino-eagle-ve145","link_regex":"/(?:MLB-|up/MLBU|p/MLB)","limit":5}
+  - {"type":"listing","url":"https://shopee.com.br/search?keyword=violino%20eagle%20ve244%20luthier","link_regex":"i\\.\\d+\\.\\d+|/product/\\d+/\\d+","limit":5}

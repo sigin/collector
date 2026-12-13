@@ -45,3 +45,7 @@ Cinco novas fontes diretas para o monitor do violino. São candidatas: não assu
 - Brave Search: configure BRAVE_SEARCH_API_KEY. Os créditos mensais e preços dependem do plano vigente; consulte https://brave.com/search/api/. Busca fornecida por Brave Search API. URLs descobertas aparecem como evidência de descoberta, sem converter snippets em preços atuais.
 - Mercado Livre: configure MELI_ACCESS_TOKEN apenas se possuir uma aplicação autorizada e token válido conforme https://developers.mercadolivre.com.br/pt_br/autenticacao-e-autorizacao. O token expira; a versão 0.2 não implementa renovação automática. Resultados da API de busca ficam em events.candidates, separados de observações diretas; preço da API não prova regulagem, estoque, frete ou cupom. Nenhuma tentativa de contornar robots.txt ou autenticação.
 - Sem secrets, as lojas diretas continuam sendo consultadas.
+
+## Monitor secundário de violinos
+
+`violino_alternativas` roda às 13:35 UTC (10h35 no Rio), com histórico separado e perfis/limites sugeridos em YAML. Veja [comparativo e fontes](docs/violinos-comparativo.md). O monitor VE144 permanece prioritário. As avaliações estruturadas são declarações da página, não prova de reputação ou de luteria.
