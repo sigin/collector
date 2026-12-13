@@ -1,0 +1,20 @@
+name: Monitor - Eagle VE144
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 13 * * *'
+  push:
+    paths:
+      - 'collector/**'
+      - 'monitors/violino.yaml'
+      - '.github/workflows/violino.yml'
+      - '.github/workflows/collect.yml'
+      - 'requirements.txt'
+permissions:
+  contents: write
+jobs:
+  collect:
+    uses: ./.github/workflows/collect.yml
+    with:
+      monitor: violino
+    secrets: inherit

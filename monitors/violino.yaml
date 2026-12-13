@@ -1,0 +1,60 @@
+id: violino
+name: Eagle VE144 4/4
+timezone: America/Sao_Paulo
+max_requests: 25
+allowed_domains:
+  - preludemusical.com.br
+  - marcelomoreiramusical.com.br
+  - virtudemusical.com.br
+  - mercadolivre.com.br
+  - mercadolibre.com
+  - meli.la
+  - shopee.com.br
+  - shp.ee
+  - musicalcordas.com.br
+  - eimusica.com.br
+search_queries:
+  - Eagle VE144 4/4 ajustado por luthier Brasil
+  - Eagle VE144 luthier site:mercadolivre.com.br
+  - Eagle VE144 luthier Prelude site:shopee.com.br
+  - Eagle VE144 regulado luthier Rio de Janeiro
+product:
+  title_regex: 'eagle.{0,80}ve[\s_-]*144|ve[\s_-]*144.{0,80}eagle'
+  currency: BRL
+  description_selectors: ['.woocommerce-product-details__short-description', '#tab-description', '.product-description', '.js-product-description', '.ui-pdp-description__content']
+  evidence:
+    luthier: '\b(?:luthier|luteria|lutheria)\b'
+    individual: 'cada instrumento|cada violino|individualmente|ajuste individual'
+    ready: 'pronto para tocar|pronto para uso|antes do envio'
+    cavalete: '\bcavalete\b'
+    pestana: '\bpestana\b'
+    alma: '\balma\b'
+    cravelhas: '\bcravelhas\b'
+    altura_cordas: 'altura das cordas|altura de cordas'
+    teste: 'testado|teste de afinação'
+  accessories:
+    arco: '\barco\b'
+    crina: 'crina (?:animal|sintética|natural)'
+    estojo: '\b(?:estojo|case)\b'
+    breu: '\b(?:breu|resina)\b'
+    espaleira: '\b(?:espaleira|apoio de ombro)\b'
+    afinador: '\bafinador (?:digital|cromático|eletrônico)\b'
+    metronomo: '\bmetr[oô]nomo\b'
+    estante: 'estante de partitura|suporte de partitura'
+    surdina: '\bsurdina\b'
+    cordas: 'cordas originais|Mauro Calixto|D.Addario|Alphayue|Erudithus'
+    cordas_reserva: 'cordas (?:de )?reserva|cordas extras'
+references:
+  - {date: '2026-12-09', url: 'https://meli.la/2daeB8w', price: 1339.99, provenance: user_reported, note: 'À vista com cupom; não verificado'}
+  - {date: '2026-12-10', url: 'https://br.shp.ee/BwLDxViG', price: 1109.00, provenance: user_reported, note: 'Prelude na Shopee; não verificado'}
+sources:
+  - {type: product, url: 'https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/', seller: Prelude Music Center}
+  - {type: product, url: 'https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/', seller: Marcelo Moreira Musical}
+  - {type: product, url: 'https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/', seller: Virtude Musical}
+  - {type: product, url: 'https://meli.la/2daeB8w'}
+  - {type: product, url: 'https://br.shp.ee/BwLDxViG'}
+  - {type: product, url: 'https://www.mercadolivre.com.br/violino-eagle-44--ajustado-luthier-ve-144-ebano/up/MLBU1964509729'}
+  - {type: product, url: 'https://www.mercadolivre.com.br/violino-eagle-44--ajustado-luthier-ve-144-ebano--espaleira/up/MLBU1975111446'}
+  - {type: listing, url: 'https://lista.mercadolivre.com.br/violino-eagle-ve-144', link_regex: '/(?:MLB-|up/MLBU|p/MLB)', limit: 4}
+  - {type: listing, url: 'https://preludemusical.com.br/?s=VE144&post_type=product', link_regex: '/produto/', seller: Prelude Music Center, limit: 4}
+  - {type: listing, url: 'https://shopee.com.br/search?keyword=eagle%20ve144%20luthier', link_regex: 'i\.\d+\.\d+|/product/\d+/\d+', limit: 4}

@@ -1,0 +1,7 @@
+id: example
+name: Example generic page
+allowed_domains: [example.com]
+sources:
+  - type: html
+    url: https://example.com/
+    selectors: {heading: h1}
