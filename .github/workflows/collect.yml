@@ -8,6 +8,8 @@ on:
     secrets:
       BRAVE_SEARCH_API_KEY:
         required: false
+      MELI_ACCESS_TOKEN:
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -30,6 +32,7 @@ jobs:
         env:
           MONITOR: ${{ inputs.monitor }}
           BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+          MELI_ACCESS_TOKEN: ${{ secrets.MELI_ACCESS_TOKEN }}
         run: |
           set +e
           python -m collector.engine "$MONITOR"

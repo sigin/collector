@@ -19,7 +19,7 @@ import yaml
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = 'CollectorMonitor/0.1 (+https://github.com/sigin/collector)'
+AGENT = 'CollectorMonitor/0.2 (+https://github.com/sigin/collector)'
 
 
 def now():
@@ -126,6 +126,23 @@ def meta(soup, name):
     return el.get('content') if el else None
 
 
+def extract_price_text(text, pattern):
+    """Only a labelled currency amount, not any number or installment."""
+    m = re.search(pattern, compact(text), re.I)
+    return money(m.group(1)) if m else None
+
+
+def explicit_accessory(text, pattern):
+    mention = evidence(text, pattern)
+    if not mention:
+        return {'status':'not_informed','evidence':None}
+    # Do not guess kit contents from a mere mention, a navigation link or a photo.
+    negative = evidence(text, r'(?:não\s+(?:acompanha|inclui|inclus[oa])|vendid[oa]\s+separadamente|sem)\s+(?:a\s+|o\s+)?(?:'+pattern+r')')
+    positive = evidence(text, r'(?:acessório\s+incluso|inclui|acompanha|inclus[oa]|contém)\s*[:\-]?\s*(?:um[a]?\s+|a\s+|o\s+)?(?:'+pattern+r')')
+    status = 'mentioned_review_required' if negative and positive else 'not_included' if negative else 'included' if positive else 'mentioned_review_required'
+    return {'status':status,'evidence':negative or positive or mention}
+
+
 def extract_product(body, cfg, source):
     soup = BeautifulSoup(body, 'html.parser')
     pc = cfg['product']
@@ -134,12 +151,12 @@ def extract_product(body, cfg, source):
     title = compact(product.get('name') or (soup.h1.get_text(' ',strip=True) if soup.h1 else meta(soup,'og:title')))
     if not re.search(pattern,title,re.I):
         raise ValueError('product identity not confirmed')
-    offers=product.get('offers',[])
-    if isinstance(offers,dict): offers=[offers]
-    offers=[o for o in offers if isinstance(o,dict) and not typed(o,'AggregateOffer')]
-    offer=offers[0] if len(offers)==1 else {}
+    raw_offers=product.get('offers',[])
+    if isinstance(raw_offers,dict): raw_offers=[raw_offers]
+    offers=[o for o in (raw_offers or []) if isinstance(o,dict) and not typed(o,'AggregateOffer')]
+    offer=offers[0] if len(offers)==1 and len(raw_offers)==1 else {}
     currency=offer.get('priceCurrency') or meta(soup,'product:price:currency')
-    raw_price=offer.get('price') if len(offers)==1 else meta(soup,'product:price:amount') if not offers else None
+    raw_price=offer.get('price') if offer else meta(soup,'product:price:amount') if not raw_offers else None
     price=money(raw_price) if currency==pc.get('currency') else None
     availability={'InStock':'in_stock','OutOfStock':'out_of_stock','SoldOut':'out_of_stock','PreOrder':'preorder','BackOrder':'backorder'}.get(str(offer.get('availability') or '').split('/')[-1],'unknown')
     parts=[BeautifulSoup(str(product.get('description') or ''),'html.parser').get_text(' ',strip=True)]
@@ -147,16 +164,28 @@ def extract_product(body, cfg, source):
         parts.extend(el.get_text(' ',strip=True) for el in soup.select(selector)[:3])
     desc=compact(' '.join(parts))[:24000]
     checks={k:evidence(title+' '+desc,p) for k,p in pc.get('evidence',{}).items()}
+    # Scoped product purchase boxes only, never body text with related products.
+    purchase = compact(' '.join(el.get_text(' ',strip=True) for selector in source.get('purchase_selectors',[]) for el in soup.select(selector)[:1]))
+    pix_pattern = r'R\$\s*([\d.]+,\d{2})\s*(?:à\s+vista\s+)?(?:no|via|com|por)\s*(?:desconto\s+)?pix\b'
+    pix_price = extract_price_text(purchase,pix_pattern)
+    if pix_price is None:
+        pix_price = extract_price_text(purchase,r'\bpix\s*[:\-]?\s*R\$\s*([\d.]+,\d{2})')
+    # A missing structured offer is not replaced with an unlabelled HTML number.
+    price_kind = 'published_structured_offer' if price is not None else 'unknown'
+    if availability == 'unknown':
+        av = soup.select_one('[itemprop="availability"]')
+        if av:
+            av_value = (av.get('href') or av.get('content') or '').split('/')[-1]
+            availability = {'InStock':'in_stock','OutOfStock':'out_of_stock','SoldOut':'out_of_stock','PreOrder':'preorder','BackOrder':'backorder'}.get(av_value,'unknown')
     accessories={}
     for name,pat in pc.get('accessories',{}).items():
-        mention=evidence(desc,pat)
-        accessories[name]={'status':'mentioned_review_required' if mention else 'not_informed','evidence':mention}
+        accessories[name]=explicit_accessory(title+' '+desc,pat)
     seller=offer.get('seller')
     if isinstance(seller,dict): seller=seller.get('name')
     return {'title':title,'seller':compact(seller or source.get('seller')) or None,'price':price,'currency':currency,
-            'price_kind':'published_structured_offer' if price is not None else 'unknown', 'availability':availability,
+            'price_kind':price_kind, 'availability':availability,
             'condition':str(offer.get('itemCondition') or product.get('itemCondition') or 'unknown').split('/')[-1],
-            'evidence':checks,'accessories':accessories,'pix_price':None,'coupon':None,'shipping':None,'total':None,'delivery':None,
+            'evidence':checks,'accessories':accessories,'pix_price':pix_price,'coupon':None,'shipping':None,'total':None,'delivery':None,
             'luthier_status':'pending_review' if checks.get('luthier') else 'not_confirmed','qualification':'candidate',
             'notes':['Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed.']}
 
@@ -198,9 +227,49 @@ def brave_search(cfg):
             r.raise_for_status()
             hits=r.json().get('web',{}).get('results',[])
             urls.extend(x['url'] for x in hits if isinstance(x.get('url'),str))
-            events.append({'type':'search','query':q,'status':'ok','count':len(hits)})
+            # Search results are discovery only. Never record snippets as current prices.
+            events.append({'type':'search','query':q,'status':'ok','count':len(hits),
+                           'discovery_urls':[x['url'] for x in hits if isinstance(x.get('url'),str)]})
         except (requests.RequestException,ValueError,KeyError) as exc:
             events.append({'type':'search','query':q,'status':'error','detail':type(exc).__name__})
+        time.sleep(1)
+    return urls,events
+
+
+def mercado_search(cfg):
+    """Optional official API; a token must be supplied by the user, not scraped."""
+    key = os.getenv('MELI_ACCESS_TOKEN')
+    queries = cfg.get('mercado_queries',[])
+    if not queries:
+        return [], []
+    if not key:
+        return [], [{'type':'mercado_api','status':'not_configured','detail':'MELI_ACCESS_TOKEN absent; official API not queried'}]
+    events, urls = [], []
+    for q in queries[:4]:
+        event={'type':'mercado_api','query':q}
+        try:
+            r=requests.get('https://api.mercadolibre.com/sites/MLB/search',
+                           params={'q':q,'limit':20},headers={'Authorization':'Bearer '+key,'Accept':'application/json'},
+                           timeout=25,allow_redirects=False)
+            r.raise_for_status()
+            if r.status_code!=200:
+                raise ValueError('unexpected API response')
+            matches=[]
+            for item in r.json().get('results',[])[:20]:
+                title=compact(item.get('title'))
+                url=item.get('permalink')
+                if not isinstance(url,str) or not re.search(cfg['product']['title_regex'],title,re.I):
+                    continue
+                url=url.replace('http://','https://',1) if url.startswith('http://') else url
+                matches.append({'title':title,'url':url,'id':item.get('id'),'seller_id':(item.get('seller') or {}).get('id'),
+                                'price':money(item.get('price')),'currency':item.get('currency_id'),
+                                'condition':item.get('condition'),'provenance':'official_search_api_candidate'})
+                urls.append(url)
+            event.update(status='ok',count=len(matches),candidates=matches)
+        except (requests.RequestException,ValueError,KeyError,TypeError) as exc:
+            code=getattr(getattr(exc,'response',None),'status_code',None)
+            event.update(status='error',detail=f'Official API: {type(exc).__name__}'+(f' HTTP {code}' if code else ''))
+        events.append(event)
         time.sleep(1)
     return urls,events
 
@@ -210,6 +279,9 @@ def collect(cfg):
     if cfg.get('search_queries'):
         urls,events=brave_search(cfg)
         queue += [{'url':u,'type':'product','origin':'search'} for u in urls[:35] if fetcher.allowed(u)]
+    api_urls,api_events=mercado_search(cfg)
+    events.extend(api_events)
+    queue += [{'url':u,'type':'product','origin':'mercado_api'} for u in api_urls if fetcher.allowed(u)]
     while queue and len(seen)<cfg.get('max_requests',40):
         src=queue.pop(0); url=src['url']
         if url in seen: continue
@@ -225,15 +297,28 @@ def collect(cfg):
                 else:
                     data=extract_product(body,cfg,src) if src.get('type')=='product' else extract_generic(body,src)
                     rows.append({'source_url':url,'url':final,'observed_at':now(),'data':data})
-                ev['status']='ok'; ev.pop('detail',None); break
+                ev['status']='ok'; ev.pop('detail',None)
+                if src.get('type')=='listing' and not links:
+                    ev.update(status='empty_unverified',detail='No extractable matching links; not proof of no offers')
+                if src.get('type')=='product' and data['price'] is None:
+                    ev.update(status='partial',detail='Product found but no unambiguous published price')
+                break
             except (requests.RequestException,ValueError,RuntimeError,KeyError,TypeError) as exc:
-                ev.update(status='error',detail=compact(str(exc))[:400],attempts=attempt+1)
                 code=getattr(getattr(exc,'response',None),'status_code',None)
+                msg=compact(str(exc))
+                category='robots' if 'robots.txt' in msg else 'access_denied' if code in (401,403,429) else 'http' if code else 'network' if isinstance(exc,requests.RequestException) else 'extraction'
+                ev.update(status='error',detail=msg[:400],attempts=attempt+1,category=category,http_status=code)
                 if attempt==0 and (isinstance(exc,requests.Timeout) or code in (500,502,503,504)):
                     time.sleep(3); continue
                 break
         events.append(ev)
-    return rows,events
+    if queue:
+        events.append({'type':'budget','status':'partial','detail':f'{len(queue)} queued URLs left at request limit'})
+    # Redirects and discovery can point at the same listing.
+    unique={}
+    for row in rows:
+        unique.setdefault(row['url'],row)
+    return list(unique.values()),events
 
 
 def persist(cfg,rows,events,out):
@@ -241,7 +326,7 @@ def persist(cfg,rows,events,out):
     prices=[r for r in rows if r['data'].get('price') is not None]
     incomplete=[e for e in events if e.get('status')!='ok']
     status='failed' if not rows or (cfg.get('product') and not prices) else 'partial' if incomplete else 'ok'
-    r={'schema':1,'monitor':cfg['id'],'date':date,'run_at':stamp,'status':status,'observations':rows,'events':events,'references':cfg.get('references',[])}
+    r={'schema':1,'monitor':cfg['id'],'name':cfg.get('name',cfg['id']),'date':date,'run_at':stamp,'status':status,'observations':rows,'events':events,'references':cfg.get('references',[]),'metrics':{'observations':len(rows),'prices':len(prices),'available':sum(x['data'].get('availability')=='in_stock' for x in rows),'errors':sum(x.get('status')=='error' for x in events)}}
     (out/'latest.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     with (out/'history.jsonl').open('a',encoding='utf-8') as f: f.write(json.dumps(r,ensure_ascii=False)+'\n')
     cols=['date','run_at','status','url','seller','title','price','currency','availability','condition','qualification','luthier_status','espaleira','shipping','pix_price','coupon']

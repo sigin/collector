@@ -36,3 +36,16 @@ class TestEngine(unittest.TestCase):
     def test_listing(self):
         links=discover(b'<a href="/produto/eagle-ve144">Eagle VE144</a><a href="https://evil.com/produto/eagle-ve144">Eagle VE144</a>','https://preludemusical.com.br/',{'link_regex':'/produto/'},Fetcher(CFG['allowed_domains']),CFG)
         self.assertEqual(links,['https://preludemusical.com.br/produto/eagle-ve144'])
+
+    def test_explicit_accessory(self):
+        from collector.engine import explicit_accessory
+        self.assertEqual(explicit_accessory('Inclui espaleira 4/4',r'\bespaleira\b')['status'],'included')
+        self.assertEqual(explicit_accessory('Sem espaleira',r'\bespaleira\b')['status'],'not_included')
+        self.assertEqual(explicit_accessory('Espaleira de madeira',r'\bespaleira\b')['status'],'mentioned_review_required')
+    def test_aggregate_price_not_single_offer(self):
+        h=HTML.replace(b'"@type":"Offer"',b'"@type":"AggregateOffer"')
+        self.assertIsNone(extract_product(h,CFG,{})['price'])
+    def test_pix_scoped(self):
+        h=HTML.replace(b'</body>',b'<div class="purchase">R$ 1.099,00 via Pix</div></body>')
+        self.assertEqual(extract_product(h,CFG,{'purchase_selectors':['.purchase']})['pix_price'],1099)
+        self.assertIsNone(extract_product(h,CFG,{})['pix_price'])

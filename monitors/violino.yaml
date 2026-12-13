@@ -1,7 +1,7 @@
 id: violino
 name: Eagle VE144 4/4
 timezone: America/Sao_Paulo
-max_requests: 25
+max_requests: 40
 allowed_domains:
   - preludemusical.com.br
   - marcelomoreiramusical.com.br
@@ -13,11 +13,19 @@ allowed_domains:
   - shp.ee
   - musicalcordas.com.br
   - eimusica.com.br
+  - querouminstrumento.com.br
+  - leimar.com.br
+  - musicalbras.com.br
+  - miyatamusic.com.br
+  - mundomax.com.br
 search_queries:
   - Eagle VE144 4/4 ajustado por luthier Brasil
   - Eagle VE144 luthier site:mercadolivre.com.br
   - Eagle VE144 luthier Prelude site:shopee.com.br
   - Eagle VE144 regulado luthier Rio de Janeiro
+mercado_queries:
+  - Eagle VE144 luthier
+  - Eagle VE144 espaleira
 product:
   title_regex: 'eagle.{0,80}ve[\s_-]*144|ve[\s_-]*144.{0,80}eagle'
   currency: BRL
@@ -37,7 +45,7 @@ product:
     crina: 'crina (?:animal|sintética|natural)'
     estojo: '\b(?:estojo|case)\b'
     breu: '\b(?:breu|resina)\b'
-    espaleira: '\b(?:espaleira|apoio de ombro)\b'
+    espaleira: '\b(?:espaleira|spaldeira|apoio de ombro|shoulder rest)\b'
     afinador: '\bafinador (?:digital|cromático|eletrônico)\b'
     metronomo: '\bmetr[oô]nomo\b'
     estante: 'estante de partitura|suporte de partitura'
@@ -58,3 +66,8 @@ sources:
   - {type: listing, url: 'https://lista.mercadolivre.com.br/violino-eagle-ve-144', link_regex: '/(?:MLB-|up/MLBU|p/MLB)', limit: 4}
   - {type: listing, url: 'https://preludemusical.com.br/?s=VE144&post_type=product', link_regex: '/produto/', seller: Prelude Music Center, limit: 4}
   - {type: listing, url: 'https://shopee.com.br/search?keyword=eagle%20ve144%20luthier', link_regex: 'i\.\d+\.\d+|/product/\d+/\d+', limit: 4}
+  - {type: product, url: 'https://www.querouminstrumento.com.br/violino-44-eagle-ve144', seller: Quero um Instrumento}
+  - {type: product, url: 'https://www.leimar.com.br/violino-44-rajado-eagle-ve144', seller: Leimar Musical}
+  - {type: product, url: 'https://www.musicalbras.com.br/arcos/violino-eagle-ve144', seller: Musicalbras}
+  - {type: product, url: 'https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional', seller: Miyata Music}
+  - {type: product, url: 'https://www.mundomax.com.br/violino-4-4-classic-series-ve144-envernizado-eagle', seller: Mundomax}

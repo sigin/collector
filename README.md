@@ -1,6 +1,6 @@
 # Collector — coletores web reutilizáveis
 
-Versão 0.1.0. Motor Python configurado por YAML, independente de IA. Cada monitor tem fontes, campos e workflow próprio. O primeiro é Eagle VE144 4/4.
+Versão 0.2.0. Motor Python configurado por YAML, independente de IA. Cada monitor tem fontes, campos e workflow próprio. O primeiro é Eagle VE144 4/4.
 
 ## Uso
 
@@ -34,4 +34,14 @@ Bloqueios, páginas dinâmicas e URLs encurtadas podem impedir a coleta na Shope
 
 `python -m unittest discover -s tests -v`
 
-O painel web e notificações próprias são melhorias futuras. A análise pode ser feita pelo ChatGPT lendo os arquivos do GitHub; não depende de uma assinatura de API de IA.
+O painel web está em https://sigin.github.io/collector/ após habilitar GitHub Pages. Notificações próprias são uma melhoria futura. A análise pode ser feita pelo ChatGPT lendo os arquivos do GitHub; não depende de uma assinatura de API de IA.
+
+## Novidades 0.2.0
+
+Cinco novas fontes diretas para o monitor do violino. São candidatas: não assumimos luteria ou reputação. A coleta separa erros de acesso, falhas de extração, listagens vazias não verificadas e ausência de preço; não trata resultados vazios como inexistência de ofertas. Acessórios com declaração explícita são diferenciados de menções; a validação final permanece humana. O campo Pix só é extraído de uma área de compra configurada e identificada, não de números encontrados na página inteira.
+
+### APIs opcionais
+
+- Brave Search: configure BRAVE_SEARCH_API_KEY. Os créditos mensais e preços dependem do plano vigente; consulte https://brave.com/search/api/. Busca fornecida por Brave Search API. URLs descobertas aparecem como evidência de descoberta, sem converter snippets em preços atuais.
+- Mercado Livre: configure MELI_ACCESS_TOKEN apenas se possuir uma aplicação autorizada e token válido conforme https://developers.mercadolivre.com.br/pt_br/autenticacao-e-autorizacao. O token expira; a versão 0.2 não implementa renovação automática. Resultados da API de busca ficam em events.candidates, separados de observações diretas; preço da API não prova regulagem, estoque, frete ou cupom. Nenhuma tentativa de contornar robots.txt ou autenticação.
+- Sem secrets, as lojas diretas continuam sendo consultadas.
