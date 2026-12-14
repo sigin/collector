@@ -1,0 +1,19 @@
+{
+  "timezone": "America/Sao_Paulo",
+  "monitors": [
+    {
+      "id": "violino",
+      "name": "Eagle VE144",
+      "due": "10:15",
+      "grace_minutes": 60,
+      "require_price": true
+    },
+    {
+      "id": "violino_alternativas",
+      "name": "Violinos alternativos",
+      "due": "10:35",
+      "grace_minutes": 60,
+      "require_price": true
+    }
+  ]
+}

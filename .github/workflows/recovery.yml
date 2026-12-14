@@ -1,0 +1,37 @@
+name: Collector - Recuperação
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 15 * * *'
+    - cron: '15 19 * * *'
+  push:
+    paths:
+      - '.github/workflows/recovery.yml'
+      - 'monitors/schedule.json'
+permissions:
+  contents: write
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.registry.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read monitor registry
+        id: registry
+        run: echo "matrix=$(python -m collector.health --matrix)" >> "$GITHUB_OUTPUT"
+  recover:
+    needs: registry
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.registry.outputs.matrix) }}
+    uses: ./.github/workflows/collect.yml
+    with:
+      monitor: ${{ matrix.monitor }}
+      only_if_stale: true
+    secrets: inherit

@@ -5,6 +5,10 @@ on:
       monitor:
         required: true
         type: string
+      only_if_stale:
+        required: false
+        type: boolean
+        default: false
     secrets:
       BRAVE_SEARCH_API_KEY:
         required: false
@@ -13,12 +17,12 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: collector-writes
+  group: collector-write-${{ inputs.monitor }}
   cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,8 +30,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
+      - name: Check if recovery is needed
+        id: guard
+        env:
+          MONITOR: ${{ inputs.monitor }}
+          ONLY_IF_STALE: ${{ inputs.only_if_stale }}
+        run: |
+          if [[ ! "$MONITOR" =~ ^[a-z0-9_-]+$ ]]; then exit 2; fi
+          if [[ "$ONLY_IF_STALE" == "true" ]] && python -m collector.health --monitor "$MONITOR"; then
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+            echo "Coleta útil já registrada hoje; recuperação dispensada." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.guard.outputs.needed == 'true'
+        run: pip install -r requirements.txt
       - name: Collect and preserve diagnostic status
+        if: steps.guard.outputs.needed == 'true'
         id: collect
         env:
           MONITOR: ${{ inputs.monitor }}
@@ -40,19 +59,34 @@ jobs:
           echo "status=$status" >> "$GITHUB_OUTPUT"
           exit 0
       - name: Persist history
+        if: steps.guard.outputs.needed == 'true'
         env:
           MONITOR: ${{ inputs.monitor }}
         run: |
+          set -e
           test -f "data/$MONITOR/latest.json"
+          test -n "$(git status --porcelain -- "data/$MONITOR")" || { echo "::error::No new collection data generated"; exit 1; }
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- "data/$MONITOR"
-          if ! git diff --cached --quiet; then
-            git commit -m "data: collect $MONITOR"
-            git pull --rebase origin main
-            git push origin HEAD:main
+          git commit -m "data: collect $MONITOR"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort || true; exit 1; }
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 3))
+          done
+          echo "::error::Could not publish collection after retries"
+          exit 1
+      - name: Preserve result diagnostics in the job summary
+        if: always() && steps.guard.outputs.needed == 'true'
+        env:
+          MONITOR: ${{ inputs.monitor }}
+        run: |
+          if test -f "data/$MONITOR/summary.md"; then
+            cat "data/$MONITOR/summary.md" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Surface failed collection
+        if: steps.guard.outputs.needed == 'true'
         env:
           STATUS: ${{ steps.collect.outputs.status }}
         run: test "$STATUS" = 0

@@ -14,4 +14,5 @@ jobs:
     uses: ./.github/workflows/collect.yml
     with:
       monitor: violino_alternativas
+      only_if_stale: ${{ github.event_name == 'schedule' }}
     secrets: inherit
