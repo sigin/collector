@@ -61,3 +61,7 @@ Cinco novas fontes diretas para o monitor do violino. São candidatas: não assu
 - Para adicionar um monitor à recuperação, registre-o em monitors/schedule.json com id, name, due, grace_minutes e require_price. Mantenha o workflow específico. Novos monitores fora do registro não são auditados.
 - Teste local: python -m collector.health --monitor violino ou python -m collector.health --audit.
 - Não há promessa de recuperação dos preços de um dia perdido; a nova coleta recebe seu horário real.
+
+## Fontes indiretas (experimento 0.4.0)
+
+Veja [documentação e limites](docs/indirect-providers.md). Action experimental sem credenciais, para Descontinho REST e cloo.be MCP. Resultados em `experiments/indirect/`, separados das séries principais. Disparo manual ou por alteração; não agendado até validar cobertura.

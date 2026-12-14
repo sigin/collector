@@ -1,0 +1,49 @@
+name: Collector - Fontes indiretas (experimental)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'collector/indirect.py'
+      - 'monitors/indirect_experiment.json'
+      - '.github/workflows/indirect.yml'
+permissions:
+  contents: write
+concurrency:
+  group: collector-indirect
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - id: probe
+        run: |
+          set +e
+          python -m collector.indirect
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+          exit 0
+      - name: Publish separate experiment report
+        run: |
+          test -f experiments/indirect/latest.json
+          test -n "$(git status --porcelain -- experiments/indirect)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- experiments/indirect
+          git commit -m "data: indirect provider experiment"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort || true; exit 1; }
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 3))
+          done
+          exit 1
+      - name: Report failures
+        env:
+          STATUS: ${{ steps.probe.outputs.status }}
+        run: test "$STATUS" = 0

@@ -1,0 +1,25 @@
+{
+  "queries": [
+    "Eagle VE144",
+    "Eagle VE145",
+    "Eagle VE244"
+  ],
+  "models": [
+    "VE144",
+    "VE145",
+    "VE244",
+    "VE245",
+    "VE441",
+    "VK544",
+    "VK644",
+    "VNM40",
+    "VNM49",
+    "Stentor Student II"
+  ],
+  "shopee_items": [
+    "23393282851"
+  ],
+  "descontinho_limit": 100,
+  "cloo_limit": 10,
+  "cloo_max_details": 2
+}
