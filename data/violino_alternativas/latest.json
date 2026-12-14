@@ -3,13 +3,13 @@
   "monitor": "violino_alternativas",
   "name": "Violinos 4/4 — oportunidades secundárias",
   "date": "2026-12-14",
-  "run_at": "2026-12-14T21:29:53.597256+00:00",
+  "run_at": "2026-12-14T21:46:20.740243+00:00",
   "status": "partial",
   "observations": [
     {
       "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
       "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
-      "observed_at": "2026-12-14T21:29:21.485159+00:00",
+      "observed_at": "2026-12-14T21:45:51.708724+00:00",
       "data": {
         "title": "Violino Eagle 4/4 VE-145 Ajustado Luthier",
         "seller": "Música Mais Spalla",
@@ -102,7 +102,7 @@
     {
       "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
       "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
-      "observed_at": "2026-12-14T21:29:23.366999+00:00",
+      "observed_at": "2026-12-14T21:45:53.517245+00:00",
       "data": {
         "title": "Violino Eagle 4/4 VE-244 Ajustado Luthier",
         "seller": "Música Mais Spalla",
@@ -195,7 +195,7 @@
     {
       "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
       "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
-      "observed_at": "2026-12-14T21:29:25.142972+00:00",
+      "observed_at": "2026-12-14T21:45:55.276948+00:00",
       "data": {
         "title": "Violino Eagle 4/4 VE-441 Completo Ajustado Luthier",
         "seller": "Música Mais Spalla",
@@ -288,7 +288,7 @@
     {
       "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
-      "observed_at": "2026-12-14T21:29:26.962630+00:00",
+      "observed_at": "2026-12-14T21:45:56.651076+00:00",
       "data": {
         "title": "VIOLINO EAGLE VE244 4/4 AJUSTADO POR LUTHIER PROFISSIONAL*",
         "seller": "Marcelo Moreira",
@@ -381,7 +381,7 @@
     {
       "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
-      "observed_at": "2026-12-14T21:29:28.677588+00:00",
+      "observed_at": "2026-12-14T21:45:57.850015+00:00",
       "data": {
         "title": "Violino Eagle VE 245 4/4 - Ajustado",
         "seller": "Musical Cordas",
@@ -474,7 +474,7 @@
     {
       "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
-      "observed_at": "2026-12-14T21:29:31.087289+00:00",
+      "observed_at": "2026-12-14T21:45:59.743254+00:00",
       "data": {
         "title": "VIOLINO MICHAEL 4/4 AJUSTADO POR LUTHIER PROFISSIONAL VNM40",
         "seller": "Marcelo Moreira",
@@ -567,7 +567,7 @@
     {
       "source_url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
       "url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
-      "observed_at": "2026-12-14T21:29:34.377325+00:00",
+      "observed_at": "2026-12-14T21:46:03.242501+00:00",
       "data": {
         "title": "Violino Michael Ébano VNM49 4/4",
         "seller": "Sonic Som",
@@ -658,102 +658,9 @@
       }
     },
     {
-      "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
-      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
-      "observed_at": "2026-12-14T21:29:45.865700+00:00",
-      "data": {
-        "title": "Violino Eagle 4/4 VK-544 Completo Ajustado Luthier",
-        "seller": "Música Mais Spalla",
-        "price": null,
-        "currency": null,
-        "price_kind": "unknown",
-        "availability": "unknown",
-        "condition": "unknown",
-        "model": "VK544",
-        "model_profile": {
-          "id": "VK544",
-          "name": "Eagle VK544",
-          "tier": "premium",
-          "target": 1500,
-          "pattern": "\\bvk[\\s_-]*544\\b",
-          "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
-          "spec": "https://eagle.com.br/eagle/violinos/"
-        },
-        "size": "4/4",
-        "rating": null,
-        "evidence": {
-          "luthier": "Violino Eagle 4/4 VK-544 Completo Ajustado Luthier",
-          "individual": null,
-          "ready": null,
-          "cavalete": null,
-          "pestana": null,
-          "alma": null,
-          "cravelhas": null,
-          "altura_cordas": null,
-          "teste": null
-        },
-        "accessories": {
-          "arco": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "crina": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "estojo": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "breu": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "espaleira": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "afinador": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "metronomo": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "estante": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "surdina": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "cordas": {
-            "status": "not_informed",
-            "evidence": null
-          },
-          "cordas_reserva": {
-            "status": "not_informed",
-            "evidence": null
-          }
-        },
-        "pix_price": null,
-        "coupon": null,
-        "shipping": null,
-        "total": null,
-        "delivery": null,
-        "luthier_status": "pending_review",
-        "qualification": "candidate",
-        "notes": [
-          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
-        ]
-      }
-    },
-    {
       "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
       "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
-      "observed_at": "2026-12-14T21:29:47.643121+00:00",
+      "observed_at": "2026-12-14T21:46:14.015644+00:00",
       "data": {
         "title": "Violino Eagle 4/4 Vk-644 Completo Ajustado Luthier",
         "seller": "Música Mais Spalla",
@@ -844,9 +751,102 @@
       }
     },
     {
+      "source_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "observed_at": "2026-12-14T21:46:15.788147+00:00",
+      "data": {
+        "title": "Violino Eagle 4/4 VK-544 Completo Ajustado Luthier",
+        "seller": "Música Mais Spalla",
+        "price": null,
+        "currency": null,
+        "price_kind": "unknown",
+        "availability": "unknown",
+        "condition": "unknown",
+        "model": "VK544",
+        "model_profile": {
+          "id": "VK544",
+          "name": "Eagle VK544",
+          "tier": "premium",
+          "target": 1500,
+          "pattern": "\\bvk[\\s_-]*544\\b",
+          "summary": "Linha Concerto; oportunidade apenas se excepcionalmente próxima ao orçamento.",
+          "spec": "https://eagle.com.br/eagle/violinos/"
+        },
+        "size": "4/4",
+        "rating": null,
+        "evidence": {
+          "luthier": "Violino Eagle 4/4 VK-544 Completo Ajustado Luthier",
+          "individual": null,
+          "ready": null,
+          "cavalete": null,
+          "pestana": null,
+          "alma": null,
+          "cravelhas": null,
+          "altura_cordas": null,
+          "teste": null
+        },
+        "accessories": {
+          "arco": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "crina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estojo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "breu": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "espaleira": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "afinador": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "metronomo": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "estante": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "surdina": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas": {
+            "status": "not_informed",
+            "evidence": null
+          },
+          "cordas_reserva": {
+            "status": "not_informed",
+            "evidence": null
+          }
+        },
+        "pix_price": null,
+        "coupon": null,
+        "shipping": null,
+        "total": null,
+        "delivery": null,
+        "luthier_status": "pending_review",
+        "qualification": "candidate",
+        "notes": [
+          "Evidence requires review of individual adjustment, seller, size, condition and inclusion. Checkout values not assumed."
+        ]
+      }
+    },
+    {
       "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
-      "observed_at": "2026-12-14T21:29:48.563693+00:00",
+      "observed_at": "2026-12-14T21:46:16.640830+00:00",
       "data": {
         "title": "Violino Eagle VE441 4/4",
         "seller": "Musical Cordas",
@@ -939,7 +939,7 @@
     {
       "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
-      "observed_at": "2026-12-14T21:29:49.509365+00:00",
+      "observed_at": "2026-12-14T21:46:17.513634+00:00",
       "data": {
         "title": "Violino Eagle VK-644 - Ajustado",
         "seller": "Musical Cordas",
@@ -1032,7 +1032,7 @@
     {
       "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
-      "observed_at": "2026-12-14T21:29:50.706780+00:00",
+      "observed_at": "2026-12-14T21:46:18.347646+00:00",
       "data": {
         "title": "Violino Eagle VK-544 - Ajustado",
         "seller": "Musical Cordas",
@@ -1125,7 +1125,7 @@
     {
       "source_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
-      "observed_at": "2026-12-14T21:29:51.524423+00:00",
+      "observed_at": "2026-12-14T21:46:19.130400+00:00",
       "data": {
         "title": "Violino Eagle VE 245 4/4 - Ajustado",
         "seller": "Musical Cordas",
@@ -1218,7 +1218,7 @@
     {
       "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
-      "observed_at": "2026-12-14T21:29:52.338429+00:00",
+      "observed_at": "2026-12-14T21:46:19.932888+00:00",
       "data": {
         "title": "VIOLINO EAGLE VE244 4/4 AJUSTADO POR LUTHIER PROFISSIONAL*",
         "seller": "Marcelo Moreira",
@@ -1311,7 +1311,7 @@
     {
       "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
-      "observed_at": "2026-12-14T21:29:53.590675+00:00",
+      "observed_at": "2026-12-14T21:46:20.734193+00:00",
       "data": {
         "title": "VIOLINO EAGLE VE145 AJUSTADO POR LUTHIER PROFISSIONAL*",
         "seller": "Marcelo Moreira",
@@ -1416,37 +1416,37 @@
     {
       "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
       "type": "product",
-      "at": "2026-12-14T21:29:17.939398+00:00",
+      "at": "2026-12-14T21:45:48.423395+00:00",
       "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/",
       "http_last_modified": null,
-      "sha256": "fbb543597dc8d5a8cb646b1ef645a633aa7ea1c034b031e8364df40b89efb291",
+      "sha256": "54460803cdfbb0270b4ca4819775b0151554f88bf44cf21732c8cea00bb3dc7e",
       "status": "partial",
       "detail": "Product found but no unambiguous published price"
     },
     {
       "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
       "type": "product",
-      "at": "2026-12-14T21:29:21.485181+00:00",
+      "at": "2026-12-14T21:45:51.708746+00:00",
       "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/",
       "http_last_modified": null,
-      "sha256": "0594373378432d7a47ea73005f88896f6b4dc8e1016adf82cad5c479087c6a2e",
+      "sha256": "cf09887c77636367e041c89989ef849fd3e51a8ae8bc53f8ee097e50384de4ed",
       "status": "partial",
       "detail": "Product found but no unambiguous published price"
     },
     {
       "url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
       "type": "product",
-      "at": "2026-12-14T21:29:23.367022+00:00",
+      "at": "2026-12-14T21:45:53.517265+00:00",
       "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/",
       "http_last_modified": null,
-      "sha256": "ba5f5051b7061666e0845267821dacced41021241dd54e3b0ae3ac116a2f24d3",
+      "sha256": "04aca21dac7088c25a693f23c7124930928f3e1fb84822717fa976b41510fc62",
       "status": "partial",
       "detail": "Product found but no unambiguous published price"
     },
     {
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
       "type": "product",
-      "at": "2026-12-14T21:29:25.142994+00:00",
+      "at": "2026-12-14T21:45:55.276967+00:00",
       "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/",
       "http_last_modified": null,
       "sha256": "1aa3070321532b894d883fee017a24408d4f156bcc4b6f6544ca7fb16c7b0976",
@@ -1455,7 +1455,7 @@
     {
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
       "type": "product",
-      "at": "2026-12-14T21:29:26.962661+00:00",
+      "at": "2026-12-14T21:45:56.651098+00:00",
       "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/",
       "http_last_modified": null,
       "sha256": "656fe195c04dcff3c4525fe0dc50e23636498f9b1781c1def288e346bc0713f0",
@@ -1464,7 +1464,7 @@
     {
       "url": "https://www.hpgmusical.com/violino-eagle-ve441-classic-series-44-ve441.html",
       "type": "product",
-      "at": "2026-12-14T21:29:28.677612+00:00",
+      "at": "2026-12-14T21:45:57.850033+00:00",
       "final_url": "https://www.hpgmusical.com/violino-eagle-ve441-classic-series-44-ve441.html",
       "http_last_modified": null,
       "sha256": "58e91d116befe65e7f5aad1432a990c56bc0aa849db66e05e5c5ac788b7c78ba",
@@ -1477,7 +1477,7 @@
     {
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
       "type": "product",
-      "at": "2026-12-14T21:29:29.708474+00:00",
+      "at": "2026-12-14T21:45:58.855926+00:00",
       "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/",
       "http_last_modified": null,
       "sha256": "784c74a33b49d2ee05f510f879d297beace939ba7851ef0b6102c7b70a865b5d",
@@ -1486,7 +1486,7 @@
     {
       "url": "https://www.cadenzza.com.br/cordas/violino/violino-44-michael-vnm40-madeira-macica",
       "type": "product",
-      "at": "2026-12-14T21:29:31.087310+00:00",
+      "at": "2026-12-14T21:45:59.743274+00:00",
       "status": "error",
       "detail": "robots.txt unavailable or restricted: HTTP 403",
       "attempts": 1,
@@ -1496,16 +1496,16 @@
     {
       "url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
       "type": "product",
-      "at": "2026-12-14T21:29:31.721091+00:00",
+      "at": "2026-12-14T21:46:00.488330+00:00",
       "final_url": "https://sonicsom.com.br/violino-michael-4-4-vnm49",
       "http_last_modified": "Sat, 12 Dec 2026 20:17:43 GMT",
-      "sha256": "56d20df212da6d0a497dadeeff51c3d6e8c21db29372fa3d227cb3a554b57887",
+      "sha256": "b7fbfd76dd5d715dd32d49351a24b06f74f17ce3ec1a75bc8095c189c4db6a5d",
       "status": "ok"
     },
     {
       "url": "https://www.sosom.com.br/corda/violino/violino-michael-vnm49-44",
       "type": "product",
-      "at": "2026-12-14T21:29:34.377345+00:00",
+      "at": "2026-12-14T21:46:03.242522+00:00",
       "status": "error",
       "detail": "robots.txt unavailable or restricted: HTTP 403",
       "attempts": 1,
@@ -1515,7 +1515,7 @@
     {
       "url": "https://musicamais.com.br/categoria-produto/cordas-eruditas/violinos/",
       "type": "listing",
-      "at": "2026-12-14T21:29:35.027437+00:00",
+      "at": "2026-12-14T21:46:03.881228+00:00",
       "final_url": "https://musicamais.com.br/categoria-produto/cordas-eruditas/violinos/",
       "http_last_modified": null,
       "sha256": "2dd97a1f75a1a2ab4f12f78b09a31bb8d94e83ea8949fe558a9568557a3eb1a4",
@@ -1525,7 +1525,7 @@
     {
       "url": "https://musicalcordas.com.br/violinos/",
       "type": "listing",
-      "at": "2026-12-14T21:29:37.724092+00:00",
+      "at": "2026-12-14T21:46:06.476328+00:00",
       "final_url": "https://musicalcordas.com.br/violinos/",
       "http_last_modified": null,
       "sha256": "12823948014602bf7d955378ffc6b0be36e4cdeaa1e355ca66be110f2f354631",
@@ -1535,7 +1535,7 @@
     {
       "url": "https://marcelomoreiramusical.com.br/instrumentos-de-cordas/violino",
       "type": "listing",
-      "at": "2026-12-14T21:29:38.716053+00:00",
+      "at": "2026-12-14T21:46:07.375451+00:00",
       "final_url": "https://marcelomoreiramusical.com.br/instrumentos-de-cordas/violino",
       "http_last_modified": null,
       "sha256": "f5e515a1b309b349ce3111f05c9c2d90f3d9a4966ce233b60ea217145f676c3e",
@@ -1545,7 +1545,7 @@
     {
       "url": "https://www.lpinstrumentosmusicais.com.br/violino",
       "type": "listing",
-      "at": "2026-12-14T21:29:39.919243+00:00",
+      "at": "2026-12-14T21:46:08.236664+00:00",
       "status": "error",
       "detail": "robots.txt unavailable or restricted: HTTP 403",
       "attempts": 1,
@@ -1555,7 +1555,7 @@
     {
       "url": "https://lista.mercadolivre.com.br/violino-eagle-ve145",
       "type": "listing",
-      "at": "2026-12-14T21:29:40.565945+00:00",
+      "at": "2026-12-14T21:46:08.749218+00:00",
       "status": "error",
       "detail": "robots.txt disallows collection",
       "attempts": 1,
@@ -1565,38 +1565,38 @@
     {
       "url": "https://shopee.com.br/search?keyword=violino%20eagle%20ve244%20luthier",
       "type": "listing",
-      "at": "2026-12-14T21:29:42.110455+00:00",
+      "at": "2026-12-14T21:46:10.239841+00:00",
       "final_url": "https://shopee.com.br/search?keyword=violino%20eagle%20ve244%20luthier",
       "http_last_modified": null,
-      "sha256": "aea873a9b114663658517712e50697836d8ffea263dd5449de952c9e070a9bbc",
+      "sha256": "524ebcaa0c5216509b398230a1a6fc4ad01fabbe1df40d2c966deae762673ec2",
       "discovered": 0,
       "status": "empty_unverified",
       "detail": "No extractable matching links; not proof of no offers"
     },
     {
-      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
       "type": "product",
-      "at": "2026-12-14T21:29:43.139961+00:00",
-      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
+      "at": "2026-12-14T21:46:11.196481+00:00",
+      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
       "http_last_modified": null,
-      "sha256": "308b2a6fe74822595e9215e8547198ebc1fc767bf22c213f0fe4329e54eb14a9",
+      "sha256": "c0735d62de8a9c0d23ed034611ced3c84aa171d60eaae5cbeae00d320b23281a",
       "status": "partial",
       "detail": "Product found but no unambiguous published price"
     },
     {
-      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
+      "url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
       "type": "product",
-      "at": "2026-12-14T21:29:45.865719+00:00",
-      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/",
+      "at": "2026-12-14T21:46:14.015671+00:00",
+      "final_url": "https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/",
       "http_last_modified": null,
-      "sha256": "47e437233b3f663754155b998d72c8bba0b209bfb4663877e954f416aa7c196b",
+      "sha256": "bed131ef273770a314ea5d9539021e315c67bdc775e8087c5289d85345fe997b",
       "status": "partial",
       "detail": "Product found but no unambiguous published price"
     },
     {
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
       "type": "product",
-      "at": "2026-12-14T21:29:47.643143+00:00",
+      "at": "2026-12-14T21:46:15.788175+00:00",
       "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563",
       "http_last_modified": null,
       "sha256": "ca75da5ce4d3547e17b6a7525a2ce4f155650fe876b6c62113f3eb87595024e7",
@@ -1605,7 +1605,7 @@
     {
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
       "type": "product",
-      "at": "2026-12-14T21:29:48.563715+00:00",
+      "at": "2026-12-14T21:46:16.640852+00:00",
       "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-644-ajustado/?entry_path=category&entry_category_id=14215563",
       "http_last_modified": null,
       "sha256": "0a33dabc2efc8f6dc466435688f2fc8588e704a27c16459c35cbe9c1b320a9bf",
@@ -1614,7 +1614,7 @@
     {
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
       "type": "product",
-      "at": "2026-12-14T21:29:49.509384+00:00",
+      "at": "2026-12-14T21:46:17.513655+00:00",
       "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-vk-544-ajustado/?entry_path=category&entry_category_id=14215563",
       "http_last_modified": null,
       "sha256": "d24e814f42f09875c9aa9b00bf0718fc98411346b1c6260a3cc480dc0a137ac6",
@@ -1623,7 +1623,7 @@
     {
       "url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
       "type": "product",
-      "at": "2026-12-14T21:29:50.706799+00:00",
+      "at": "2026-12-14T21:46:18.347664+00:00",
       "final_url": "https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563",
       "http_last_modified": null,
       "sha256": "656fe195c04dcff3c4525fe0dc50e23636498f9b1781c1def288e346bc0713f0",
@@ -1632,7 +1632,7 @@
     {
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
       "type": "product",
-      "at": "2026-12-14T21:29:51.524442+00:00",
+      "at": "2026-12-14T21:46:19.130420+00:00",
       "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
       "http_last_modified": null,
       "sha256": "1aa3070321532b894d883fee017a24408d4f156bcc4b6f6544ca7fb16c7b0976",
@@ -1641,7 +1641,7 @@
     {
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
       "type": "product",
-      "at": "2026-12-14T21:29:52.338448+00:00",
+      "at": "2026-12-14T21:46:19.932909+00:00",
       "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765",
       "http_last_modified": null,
       "sha256": "f25cb1cf4849accd98745015ee49d73b2e3a76d48c490a1b61b355c6fc21ef0a",

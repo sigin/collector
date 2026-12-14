@@ -18,10 +18,10 @@ Preços publicados; candidatos não qualificados automaticamente.
   - https://marcelomoreiramusical.com.br/produtos/violino-michael-4-4-ajustado-por-luthier-profissional-vnm40/
 - Violino Michael Ébano VNM49 4/4: 1679.0 BRL; in_stock; not_confirmed
   - https://sonicsom.com.br/violino-michael-4-4-vnm49
-- Violino Eagle 4/4 VK-544 Completo Ajustado Luthier: None ; unknown; pending_review
-  - https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/
 - Violino Eagle 4/4 Vk-644 Completo Ajustado Luthier: None ; unknown; pending_review
   - https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/
+- Violino Eagle 4/4 VK-544 Completo Ajustado Luthier: None ; unknown; pending_review
+  - https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/
 - Violino Eagle VE441 4/4: 1649.9 BRL; in_stock; not_confirmed
   - https://musicalcordas.com.br/produtos/violino-eagle-ve441-4-4/?entry_path=category&entry_category_id=14215563
 - Violino Eagle VK-644 - Ajustado: 2799.9 BRL; in_stock; pending_review
@@ -47,5 +47,5 @@ Preços publicados; candidatos não qualificados automaticamente.
 - https://www.lpinstrumentosmusicais.com.br/violino: error robots.txt unavailable or restricted: HTTP 403
 - https://lista.mercadolivre.com.br/violino-eagle-ve145: error robots.txt disallows collection
 - https://shopee.com.br/search?keyword=violino%20eagle%20ve244%20luthier: empty_unverified No extractable matching links; not proof of no offers
-- https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/: partial Product found but no unambiguous published price
 - https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/: partial Product found but no unambiguous published price
+- https://musicamais.com.br/produto/violino-eagle-4-4-vk-544-profissional-abeto-solido-completo/: partial Product found but no unambiguous published price
