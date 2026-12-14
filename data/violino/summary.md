@@ -33,3 +33,4 @@ Preços publicados; candidatos não qualificados automaticamente.
 - https://www.leimar.com.br/violino-44-rajado-eagle-ve144: error robots.txt unavailable or restricted: HTTP 403
 - https://www.musicalbras.com.br/arcos/violino-eagle-ve144: partial Product found but no unambiguous published price
 - https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional: partial Product found but no unambiguous published price
+- https://www.lpinstrumentosmusicais.com.br/violino-eagle-ve144-4-4-novo: error robots.txt unavailable or restricted: HTTP 403
