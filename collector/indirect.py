@@ -16,6 +16,7 @@ import requests
 ROOT=Path(__file__).resolve().parents[1]
 DES='https://descontinho.app/api/v1'
 CLOO='https://cloo.be/mcp'
+OPEN_DATA={'farejapreco':'https://farejapreco.com.br','mundododesconto':'https://mundododesconto.com.br'}
 AGENT='CollectorMonitor/0.4 (+https://github.com/sigin/collector)'
 
 
@@ -74,14 +75,47 @@ def normalize(row,provider,models):
             'shipping':None,'coupon':None,'seller':None}
 
 
+def normalize_open(row,provider,models):
+    """Open-data sources: preserve source restrictions and attribution."""
+    if not isinstance(row,dict):
+        return None
+    base=OPEN_DATA[provider]
+    source=safe_link(row.get('product_url'),urlsplit(base).hostname)
+    if not source or not isinstance(row.get('id'),str):
+        return None
+    # Mundo do Desconto does not distribute titles/prices in its API.
+    # Link slug is a discovery hint, not independently verified product identity.
+    title=row.get('product') if provider=='farejapreco' else urlsplit(source).path.split('/')[-1].replace('-',' ')
+    model=model_for(title,models)
+    if not model:
+        return None
+    verified=row.get('price_checked_at') or row.get('last_updated') if provider=='farejapreco' else None
+    price=None
+    if provider=='farejapreco' and row.get('price_status')=='published' and row.get('currency')=='BRL' and verified:
+        try:
+            parsed=dt.datetime.fromisoformat(verified.replace('Z','+00:00'))
+            if parsed.tzinfo is None:
+                parsed=parsed.replace(tzinfo=dt.timezone.utc)
+            age=dt.datetime.now(dt.timezone.utc)-parsed
+            if dt.timedelta(minutes=-5)<=age<=dt.timedelta(days=3):
+                price=positive(row.get('price'))
+        except (ValueError,TypeError,AttributeError):
+            pass
+    return {'provider':provider,'id':row['id'],'title':title[:300],'model':model,'source_url':source,
+            'marketplace':row.get('store'),'price':price,'currency':'BRL' if price else row.get('currency'),
+            'source_verified_at':verified,'retrieved_at':stamp(),'price_status':row.get('price_status'),
+            'qualification':'indirect_candidate','availability':'unknown','luthier_status':'not_confirmed',
+            'shipping':None,'coupon':None,'seller':None,'identity_source':'product_title' if provider=='farejapreco' else 'url_slug_hint'}
+
+
 def list_rows(data):
     if isinstance(data,list):
         return [r for r in data if isinstance(r,dict)]
     if isinstance(data,dict):
-        for key in ('data','ofertas','offers','results','items'):
+        for key in ('data','ofertas','offers','results','items','produtos','products','pages','resultados'):
             if key in data and isinstance(data[key],(dict,list)):
                 return list_rows(data[key])
-        if 'title' in data and ('url' in data or 'pageUrl' in data):
+        if ('title' in data and ('url' in data or 'pageUrl' in data)) or ('id' in data and 'product_url' in data):
             return [data]
     raise ValueError('unrecognized response structure')
 
@@ -149,19 +183,26 @@ def run(cfg,session=None):
     session=session or requests.Session()
     session.headers.update({'User-Agent':AGENT})
     events=[]; candidates={}
-    def probe(provider,query,fn):
-        event={'provider':provider,'query':query,'retrieved_at':stamp()}
+    def probe(provider,query,fn,control=False):
+        event={'provider':provider,'query':query,'retrieved_at':stamp(),'control':control}
         try:
             result=fn()
             rows=list_rows(result)
-            matches=[c for r in rows if (c:=normalize(r,provider,cfg['models']))]
+            normalize_row=normalize_open if provider in OPEN_DATA else normalize
+            matches=[] if control else [c for r in rows if (c:=normalize_row(r,provider,cfg['models']))]
             for c in matches:
                 candidates[(provider,c['id'])]=c
-            event.update(status='matched' if matches else 'no_matching_result',returned=len(rows),matched=len(matches))
+            event.update(status=('control_ok' if rows else 'control_empty') if control else 'matched' if matches else 'no_matching_result',
+                         returned=len(rows),matched=len(matches))
+            if isinstance(result,dict):
+                event['response_keys']=sorted(result.keys())[:25]
+            if rows:
+                event['row_keys']=sorted(rows[0].keys())[:30]
         except (requests.RequestException,ValueError,KeyError,TypeError,AttributeError) as exc:
             error(event,exc)
         events.append(event)
         time.sleep(1)
+        return event
     def des_get(path,params=None):
         response=session.get(DES+path,params=params,timeout=(8,25),allow_redirects=False)
         if response.is_redirect:
@@ -173,6 +214,8 @@ def run(cfg,session=None):
             probe('descontinho','item:'+item,lambda item=item:des_get('/products/'+item))
     # q is only a page filter, not full catalog search. No pagination sweep.
     probe('descontinho','violino (limited catalog page)',lambda:des_get('/products',{'q':'violino','category':'hobbies','limit':min(100,cfg.get('descontinho_limit',100))}))
+    # A small positive control: check that the catalog and parser can return rows.
+    probe('descontinho','control: unfiltered page',lambda:des_get('/products',{'limit':3}),control=True)
     mcp=MCP(session)
     try:
         mcp.connect()
@@ -182,15 +225,34 @@ def run(cfg,session=None):
     else:
         for q in cfg.get('queries',[])[:3]:
             probe('cloo.be',q,lambda q=q:mcp.call('buscar_ofertas',{'termo':q,'limite':min(20,cfg.get('cloo_limit',10))}))
+        probe('cloo.be','control: air fryer',lambda:mcp.call('buscar_ofertas',{'termo':'air fryer','limite':3}),control=True)
+        probe('cloo.be','violino',lambda:mcp.call('buscar_ofertas',{'termo':'violino','limite':10}))
         # Read only a bounded number of matching offers; do not bulk harvest.
         ids=[c['id'] for c in candidates.values() if c['provider']=='cloo.be'][:min(2,cfg.get('cloo_max_details',2))]
         for item in ids:
             probe('cloo.be','detail:'+item,lambda item=item:mcp.call('fetch',{'id':item}))
+    # Both interfaces document GET /api/v1/produtos. Mundo do Desconto
+    # returns discovery links only; never fetch its HTML to republish withheld data.
+    for provider,base in OPEN_DATA.items():
+        def search(q,limit=8):
+            resp=session.get(base+'/api/v1/produtos',params={'q':q,'limite':limit},
+                             timeout=(8,20),allow_redirects=False)
+            if resp.is_redirect:
+                raise ValueError('unexpected redirect')
+            resp.raise_for_status()
+            return resp.json()
+        # Stop on rate limiting; do not circumvent provider quotas.
+        for query,control in [('Eagle VE144',False),('Eagle VE145',False),('violino',False),('iPhone 17',True)]:
+            event=probe(provider,('control: ' if control else '')+query,
+                        lambda q=query,c=control:search(q,3 if c else 8),control=control)
+            if event.get('http_status')==429:
+                break
     return {'schema':1,'experiment':'indirect','run_at':stamp(),'status':'partial' if any(e['status']=='error' for e in events) else 'ok',
             'candidates':list(candidates.values()),'events':events,
             'limitations':['No guarantee of full catalog coverage, price freshness, stock, seller identity, shipping or individual luthier setup.',
                            'Indirect candidates never enter the direct price series. Source timestamps are not retrieval timestamps.',
-                           'Descontinho and cloo.be may receive affiliate commission; source links are attribution, not verified checkout links.']}
+                           'Descontinho and cloo.be may receive affiliate commission; source links are attribution, not verified checkout links.',
+                           'FarejaPreço prices are cited with original date and product_url; Mundo do Desconto is discovery only.']}
 
 
 def main():

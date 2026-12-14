@@ -91,3 +91,5 @@ sources:
   - {"type":"listing","url":"https://www.lpinstrumentosmusicais.com.br/violino","link_regex":"violino","limit":5,"seller":"LP Instrumentos"}
   - {"type":"listing","url":"https://lista.mercadolivre.com.br/violino-eagle-ve145","link_regex":"/(?:MLB-|up/MLBU|p/MLB)","limit":5}
   - {"type":"listing","url":"https://shopee.com.br/search?keyword=violino%20eagle%20ve244%20luthier","link_regex":"i\\.\\d+\\.\\d+|/product/\\d+/\\d+","limit":5}
+
+  - {"type":"product","url":"https://musicamais.com.br/produto/violino-eagle-4-4-vk-644-profissional-abeto-solido-completo/","seller":"Música Mais Spalla","purchase_selectors":[".summary .price",".summary .price-pix"]}

@@ -3,6 +3,7 @@ name: Eagle VE144 4/4
 timezone: America/Sao_Paulo
 max_requests: 40
 allowed_domains:
+  - lpinstrumentosmusicais.com.br
   - preludemusical.com.br
   - marcelomoreiramusical.com.br
   - virtudemusical.com.br
@@ -71,3 +72,5 @@ sources:
   - {type: product, url: 'https://www.musicalbras.com.br/arcos/violino-eagle-ve144', seller: Musicalbras}
   - {type: product, url: 'https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional', seller: Miyata Music}
   - {type: product, url: 'https://www.mundomax.com.br/violino-4-4-classic-series-ve144-envernizado-eagle', seller: Mundomax}
+
+  - {type: product, url: 'https://www.lpinstrumentosmusicais.com.br/violino-eagle-ve144-4-4-novo', seller: LP Instrumentos Musicais}
