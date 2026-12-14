@@ -1,10 +1,10 @@
 # Eagle VE144 4/4
 
-Data: 2026-12-13 | Status: partial | Observações: 7
+Data: 2026-12-14 | Status: partial | Observações: 7
 
 Preços publicados; candidatos não qualificados automaticamente.
 
-- Violino Eagle Ve 144 C/ Case Completo - Ajustado e Revisado Por Luthier: 1229.99 BRL; out_of_stock; pending_review
+- Violino Eagle Ve 144 C/ Case Completo - Ajustado e Revisado Por Luthier: 1229.99 BRL; in_stock; pending_review
   - https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/
 - VIOLINO EAGLE VE144 AJUSTADO POR LUTHIER PROFISSIONAL*: 1406.99 BRL; out_of_stock; pending_review
   - https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/
