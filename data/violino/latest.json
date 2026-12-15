@@ -2,14 +2,14 @@
   "schema": 1,
   "monitor": "violino",
   "name": "Eagle VE144 4/4",
-  "date": "2026-12-14",
-  "run_at": "2026-12-14T21:46:11.637114+00:00",
+  "date": "2026-12-15",
+  "run_at": "2026-12-15T10:51:20.041631+00:00",
   "status": "partial",
   "observations": [
     {
       "source_url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
       "url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
-      "observed_at": "2026-12-14T21:45:53.300757+00:00",
+      "observed_at": "2026-12-15T10:50:58.738435+00:00",
       "data": {
         "title": "Violino Eagle Ve 144 C/ Case Completo - Ajustado e Revisado Por Luthier",
         "seller": "Prelude Music Center",
@@ -94,7 +94,7 @@
     {
       "source_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
-      "observed_at": "2026-12-14T21:45:54.579261+00:00",
+      "observed_at": "2026-12-15T10:51:00.144357+00:00",
       "data": {
         "title": "VIOLINO EAGLE VE144 AJUSTADO POR LUTHIER PROFISSIONAL*",
         "seller": "Marcelo Moreira",
@@ -179,7 +179,7 @@
     {
       "source_url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
       "url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
-      "observed_at": "2026-12-14T21:45:56.000896+00:00",
+      "observed_at": "2026-12-15T10:51:03.438190+00:00",
       "data": {
         "title": "Violino 4/4 Eagle VE144 Ajustado Completo(Cordas M.Calixto)",
         "seller": "Virtude Musical",
@@ -264,7 +264,7 @@
     {
       "source_url": "https://www.querouminstrumento.com.br/violino-44-eagle-ve144",
       "url": "https://www.querouminstrumento.com.br/violino-44-eagle-ve144",
-      "observed_at": "2026-12-14T21:46:06.168780+00:00",
+      "observed_at": "2026-12-15T10:51:13.599163+00:00",
       "data": {
         "title": "Violino 4/4 Eagle VE144",
         "seller": "Quero um Instrumento",
@@ -349,7 +349,7 @@
     {
       "source_url": "https://www.musicalbras.com.br/arcos/violino-eagle-ve144",
       "url": "https://www.musicalbras.com.br/arcos/violino-eagle-ve144",
-      "observed_at": "2026-12-14T21:46:08.428424+00:00",
+      "observed_at": "2026-12-15T10:51:16.226722+00:00",
       "data": {
         "title": "Violino 4/4 Eagle VE144 rajado Master Series | MUSICALBRAS",
         "seller": "Musicalbras",
@@ -434,7 +434,7 @@
     {
       "source_url": "https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional",
       "url": "https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional",
-      "observed_at": "2026-12-14T21:46:09.866765+00:00",
+      "observed_at": "2026-12-15T10:51:17.805052+00:00",
       "data": {
         "title": "Violino Eagle Ve144 4/4 Arco Breu Estojo Luxo Profissional",
         "seller": "Miyata Music",
@@ -519,7 +519,7 @@
     {
       "source_url": "https://www.mundomax.com.br/violino-4-4-classic-series-ve144-envernizado-eagle",
       "url": "https://www.mundomax.com.br/violino-4-4-classic-series-ve144-envernizado-eagle",
-      "observed_at": "2026-12-14T21:46:10.989326+00:00",
+      "observed_at": "2026-12-15T10:51:19.515712+00:00",
       "data": {
         "title": "Violino Eagle VE144 Series Classic 4/4 Envernizado",
         "seller": "Mundomax",
@@ -616,34 +616,34 @@
     {
       "url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
       "type": "product",
-      "at": "2026-12-14T21:45:49.245311+00:00",
+      "at": "2026-12-15T10:50:54.554889+00:00",
       "final_url": "https://preludemusical.com.br/produto/violino-eagle-ve-144-c-case-completo-ajustado/",
       "http_last_modified": null,
-      "sha256": "8d8ac2e7ca01b9c497b0e42e88102891e1df2850d02c880974cc7b800e55713e",
+      "sha256": "488c4553fbbccc155be4b793101ad8ca79ad6da295e65c232adb249e1e669319",
       "status": "ok"
     },
     {
       "url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
       "type": "product",
-      "at": "2026-12-14T21:45:53.300782+00:00",
+      "at": "2026-12-15T10:50:58.738454+00:00",
       "final_url": "https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve144-ajustado-por-luthier-profissional/",
       "http_last_modified": null,
-      "sha256": "0aeb0086ecde181261464ddd0c473bc7eb0760833ff0b7353169e9b600394fe7",
+      "sha256": "b8975b89f21bc915d83397115ef307ad9cc0cd7953bc3e175622e729090b5b03",
       "status": "ok"
     },
     {
       "url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
       "type": "product",
-      "at": "2026-12-14T21:45:54.579286+00:00",
+      "at": "2026-12-15T10:51:00.144380+00:00",
       "final_url": "https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/",
       "http_last_modified": null,
-      "sha256": "95356456a44e34bbcb9efae43927d01001820c293a3463793d3f9b4247b2ac30",
+      "sha256": "248a6d1246188d347a2dd429bd9aee13ae6f73fe6ea1cc5b0217b87e0245f598",
       "status": "ok"
     },
     {
       "url": "https://meli.la/2daeB8w",
       "type": "product",
-      "at": "2026-12-14T21:45:56.000918+00:00",
+      "at": "2026-12-15T10:51:03.438210+00:00",
       "status": "error",
       "detail": "robots.txt disallows collection",
       "attempts": 1,
@@ -653,7 +653,7 @@
     {
       "url": "https://br.shp.ee/BwLDxViG",
       "type": "product",
-      "at": "2026-12-14T21:45:57.927431+00:00",
+      "at": "2026-12-15T10:51:05.432373+00:00",
       "status": "error",
       "detail": "robots.txt unavailable or restricted: HTTP 307",
       "attempts": 1,
@@ -663,7 +663,7 @@
     {
       "url": "https://www.mercadolivre.com.br/violino-eagle-44--ajustado-luthier-ve-144-ebano/up/MLBU1964509729",
       "type": "product",
-      "at": "2026-12-14T21:45:58.253723+00:00",
+      "at": "2026-12-15T10:51:05.697442+00:00",
       "status": "error",
       "detail": "robots.txt disallows collection",
       "attempts": 1,
@@ -673,7 +673,7 @@
     {
       "url": "https://www.mercadolivre.com.br/violino-eagle-44--ajustado-luthier-ve-144-ebano--espaleira/up/MLBU1975111446",
       "type": "product",
-      "at": "2026-12-14T21:45:59.015606+00:00",
+      "at": "2026-12-15T10:51:06.856275+00:00",
       "status": "error",
       "detail": "robots.txt disallows collection",
       "attempts": 1,
@@ -683,7 +683,7 @@
     {
       "url": "https://lista.mercadolivre.com.br/violino-eagle-ve-144",
       "type": "listing",
-      "at": "2026-12-14T21:45:59.769919+00:00",
+      "at": "2026-12-15T10:51:07.692678+00:00",
       "status": "error",
       "detail": "robots.txt disallows collection",
       "attempts": 1,
@@ -693,10 +693,10 @@
     {
       "url": "https://preludemusical.com.br/?s=VE144&post_type=product",
       "type": "listing",
-      "at": "2026-12-14T21:46:00.870962+00:00",
+      "at": "2026-12-15T10:51:08.589540+00:00",
       "final_url": "https://preludemusical.com.br/?s=VE144&post_type=product",
       "http_last_modified": null,
-      "sha256": "244273e6123ca1b3e1e1d8cf4ecca0df6daf8e6bec0e2be1b8c07666974b3e51",
+      "sha256": "03d13658b9e5ca7da3e76415bb3a00a7c8978ccf5144556fdc49c263a88b6b8b",
       "discovered": 0,
       "status": "empty_unverified",
       "detail": "No extractable matching links; not proof of no offers"
@@ -704,10 +704,10 @@
     {
       "url": "https://shopee.com.br/search?keyword=eagle%20ve144%20luthier",
       "type": "listing",
-      "at": "2026-12-14T21:46:03.274344+00:00",
+      "at": "2026-12-15T10:51:10.886088+00:00",
       "final_url": "https://shopee.com.br/search?keyword=eagle%20ve144%20luthier",
       "http_last_modified": null,
-      "sha256": "aea873a9b114663658517712e50697836d8ffea263dd5449de952c9e070a9bbc",
+      "sha256": "7855d8932eabe39927e8f862e6303ad0f2dc1567d5079094d1b38224075100e7",
       "discovered": 0,
       "status": "empty_unverified",
       "detail": "No extractable matching links; not proof of no offers"
@@ -715,7 +715,7 @@
     {
       "url": "https://www.querouminstrumento.com.br/violino-44-eagle-ve144",
       "type": "product",
-      "at": "2026-12-14T21:46:04.292116+00:00",
+      "at": "2026-12-15T10:51:11.827830+00:00",
       "final_url": "https://www.querouminstrumento.com.br/violino-44-eagle-ve144",
       "http_last_modified": null,
       "sha256": "55c7f75923ac73f5b298ab6ccc7e030d715622dd04a65a1aa0ea89f408f05a43",
@@ -725,7 +725,7 @@
     {
       "url": "https://www.leimar.com.br/violino-44-rajado-eagle-ve144",
       "type": "product",
-      "at": "2026-12-14T21:46:06.168803+00:00",
+      "at": "2026-12-15T10:51:13.599183+00:00",
       "status": "error",
       "detail": "robots.txt unavailable or restricted: HTTP 403",
       "attempts": 1,
@@ -735,17 +735,17 @@
     {
       "url": "https://www.musicalbras.com.br/arcos/violino-eagle-ve144",
       "type": "product",
-      "at": "2026-12-14T21:46:06.708875+00:00",
+      "at": "2026-12-15T10:51:14.008237+00:00",
       "final_url": "https://www.musicalbras.com.br/arcos/violino-eagle-ve144",
       "http_last_modified": null,
-      "sha256": "eea45a4a179b4da17c63b68eade5fa07b70cf51c681d891ee437c55d3598d1a4",
+      "sha256": "8aebdd3f003ddbbadc72fe566b52bbdeac01aed34a5d2ad5d61e613d690af963",
       "status": "partial",
       "detail": "Product found but no unambiguous published price"
     },
     {
       "url": "https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional",
       "type": "product",
-      "at": "2026-12-14T21:46:08.428456+00:00",
+      "at": "2026-12-15T10:51:16.226742+00:00",
       "final_url": "https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional",
       "http_last_modified": null,
       "sha256": "4957a4674d8d86a27d660092fbcad06b36e81dbf8d7e9ad558f2e0846ea1de27",
@@ -755,16 +755,16 @@
     {
       "url": "https://www.mundomax.com.br/violino-4-4-classic-series-ve144-envernizado-eagle",
       "type": "product",
-      "at": "2026-12-14T21:46:09.866789+00:00",
+      "at": "2026-12-15T10:51:17.805072+00:00",
       "final_url": "https://www.mundomax.com.br/violino-4-4-classic-series-ve144-envernizado-eagle",
       "http_last_modified": null,
-      "sha256": "0801ef65229da4e6ae2639ad41f39b9feec29a0a989ec9843812360193cdc9eb",
+      "sha256": "fb405998957da5be6a20d163e231c7872807b73b261c362fbe4d97321d79c9f8",
       "status": "ok"
     },
     {
       "url": "https://www.lpinstrumentosmusicais.com.br/violino-eagle-ve144-4-4-novo",
       "type": "product",
-      "at": "2026-12-14T21:46:10.989347+00:00",
+      "at": "2026-12-15T10:51:19.515731+00:00",
       "status": "error",
       "detail": "robots.txt unavailable or restricted: HTTP 403",
       "attempts": 1,

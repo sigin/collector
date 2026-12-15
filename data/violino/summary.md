@@ -1,6 +1,6 @@
 # Eagle VE144 4/4
 
-Data: 2026-12-14 | Status: partial | Observações: 7
+Data: 2026-12-15 | Status: partial | Observações: 7
 
 Preços publicados; candidatos não qualificados automaticamente.
 
