@@ -1,7 +1,7 @@
 id: violino_alternativas
 name: Violinos 4/4 — oportunidades secundárias
 timezone: America/Sao_Paulo
-max_requests: 35
+max_requests: 40
 allowed_domains:
   - preludemusical.com.br
   - marcelomoreiramusical.com.br
@@ -26,6 +26,8 @@ allowed_domains:
   - sosom.com.br
   - rainhamusical.com.br
 search_queries:
+  - Antoni Marsale HV320 violino 4/4 ajustado luthier promoção reposição
+  - Antoni Marsale HV110 HV380 violino 4/4 novo Brasil
   - Eagle VE145 VE244 VE245 ajustado luthier 4/4 Brasil
   - Eagle VK544 VK644 violino 4/4 ajustado luthier promoção
   - Michael VNM49 VNM40 violino ajustado luthier 4/4
@@ -38,7 +40,7 @@ mercado_queries:
   - Michael VNM49 VNM40 violino
   - Stentor Student II violino
 product:
-  title_regex: '(?:\b(?:eagle.{0,75}v[ek][\s_-]*(?:145|244|245|441|544|644)|v[ek][\s_-]*(?:145|244|245|441|544|644).{0,75}eagle|michael.{0,75}vnm[\s_-]*(?:40|49)|vnm[\s_-]*(?:40|49).{0,75}michael|stentor.{0,45}(?:student\s*(?:ii|2)|1500))\b)'
+  title_regex: '(?:\b(?:eagle.{0,75}v[ek][\s_-]*(?:145|244|245|441|544|644)|v[ek][\s_-]*(?:145|244|245|441|544|644).{0,75}eagle|michael.{0,75}vnm[\s_-]*(?:40|49)|vnm[\s_-]*(?:40|49).{0,75}michael|stentor.{0,45}(?:student\s*(?:ii|2)|1500)|ant[oô]ni(?:o)?\s+marsale.{0,80}hv[\s_-]*(?:110|320|380)|hv[\s_-]*(?:110|320|380).{0,80}ant[oô]ni(?:o)?\s+marsale)\b)'
   require_full_size: true
   currency: BRL
   description_selectors: ['.woocommerce-product-details__short-description', '#tab-description', '.product-description', '.js-product-description', '.ui-pdp-description__content']
@@ -74,7 +76,13 @@ models:
   - {"id":"STENTOR1500","name":"Stentor Student II","tier":"comparar","target":1300,"pattern":"\\bstentor.{0,45}(?:student\\s*(?:ii|2)\\b|1500\\b)","summary":"Madeiras maciças, kit de estudo; verificar vendedor nacional, frete e regulagem.","spec":"https://www.stentor-music.com/products/stentor-student-ii-violin-outfit-1500.html"}
   - {"id":"VE441","name":"Eagle VE441","tier":"economico","target":900,"pattern":"\\bve[\\s_-]*441\\b","summary":"Pro Series; madeiras sólidas, espelho em ébano e demais componentes Boxwood.","spec":"https://eagle.com.br/ve441/"}
   - {"id":"VNM40","name":"Michael VNM40","tier":"economico","target":800,"pattern":"\\bvnm[\\s_-]*40\\b","summary":"Tampo spruce sólido; componentes Blackwood, arco, estojo, breu e espaleira de fábrica; confirmar anúncio.","spec":"https://www.michael.com.br/michael-fullfilment/produto/violino-michael-vnm40"}
+  - {"id":"HV110","name":"Antoni Marsale HV110","tier":"economico","target":1000,"pattern":"\\bhv[\\s_-]*110\\b","summary":"Segundo a HPG, corpo maciço, espelho de ébano, componentes Boxwood e cordas Erudithus. Confirmar unidade e ajuste.","spec":"https://www.hpgmusical.com/violino-antoni-marsale-serie-hv110-stradivari-44-44.html"}
+  - {"id":"HV320","name":"Antoni Marsale HV320","tier":"equivalente","target":1250,"pattern":"\\bhv[\\s_-]*320\\b","summary":"Alternativa prioritária: corpo maciço e componentes de ébano, com regulagem descrita pela HPG. Acompanhar reposição.","spec":"https://www.hpgmusical.com/violino-antoni-marsale-serie-hv320-stradivari-44-44.html"}
+  - {"id":"HV380","name":"Antoni Marsale HV380","tier":"premium","target":1450,"pattern":"\\bhv[\\s_-]*380\\b","summary":"Corpo maciço e componentes de ébano segundo a HPG; acompanhar reposição e promoção excepcional.","spec":"https://www.hpgmusical.com/violino-antoni-marsale-serie-hv380-stradivari.html"}
 sources:
+  - {"type":"product","url":"https://www.hpgmusical.com/violino-antoni-marsale-serie-hv110-stradivari-44-44.html","seller":"HPG Musical","purchase_selectors":[".product-info-main .price-box",".product-info-main .price-pix",".product-info-main .price"]}
+  - {"type":"product","url":"https://www.hpgmusical.com/violino-antoni-marsale-serie-hv320-stradivari-44-44.html","seller":"HPG Musical","purchase_selectors":[".product-info-main .price-box",".product-info-main .price-pix",".product-info-main .price"]}
+  - {"type":"product","url":"https://www.hpgmusical.com/violino-antoni-marsale-serie-hv380-stradivari.html","seller":"HPG Musical","purchase_selectors":[".product-info-main .price-box",".product-info-main .price-pix",".product-info-main .price"]}
   - {"type":"product","url":"https://musicamais.com.br/produto/violino-eagle-4-4-ve-145-ajustado-luthier/","seller":"Música Mais Spalla","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
   - {"type":"product","url":"https://musicamais.com.br/produto/violino-eagle-4-4-vk-244-profissional-abeto-solido-completo/","seller":"Música Mais Spalla","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}
   - {"type":"product","url":"https://musicamais.com.br/produto/violino-eagle-4-4-ve-441-profissional-abeto-solido-completo/","seller":"Música Mais Spalla","purchase_selectors":[".summary .price",".summary .price-pix",".summary .woocommerce-Price-amount",".js-price-display",".js-payment-discount-price-product"]}

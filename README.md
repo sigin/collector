@@ -65,3 +65,5 @@ Cinco novas fontes diretas para o monitor do violino. São candidatas: não assu
 ## Fontes indiretas (experimento 0.4.0)
 
 Veja [documentação e limites](docs/indirect-providers.md). Action experimental sem credenciais, para Descontinho REST e cloo.be MCP. Resultados em `experiments/indirect/`, separados das séries principais. Disparo manual ou por alteração; não agendado até validar cobertura.
+
+O monitor secundário também acompanha Antoni Marsale HV110, HV320 e HV380, incluindo reposição de estoque. Consulte os preços-alvo e as fichas comerciais no comparativo.

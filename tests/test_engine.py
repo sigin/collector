@@ -60,3 +60,20 @@ class TestEngine(unittest.TestCase):
         self.assertEqual(d['qualification'],'candidate')
         with self.assertRaises(ValueError):
             extract_product(h.replace(b'4/4',b'3/4'),cfg,{})
+
+    def test_marsale_alternatives(self):
+        cfg=yaml.safe_load((ROOT/'monitors/violino_alternativas.yaml').read_text(encoding='utf-8'))
+        for model in ('HV110','HV320','HV380'):
+            h=HTML.replace(b'Eagle VE144',('Antoni Marsale '+model).encode())
+            d=extract_product(h,cfg,{'seller':'Fixture'})
+            self.assertEqual(d['model'],model)
+            self.assertEqual(d['size'],'4/4')
+            self.assertEqual(d['qualification'],'candidate')
+            self.assertEqual(extract_product(h.replace(b'InStock',b'OutOfStock'),cfg,{})['availability'],'out_of_stock')
+        h=HTML.replace(b'Eagle VE144',b'Antoni Marsale HV320').replace(b'4/4',b'3/4')
+        with self.assertRaises(ValueError):
+            extract_product(h,cfg,{})
+    def test_marsale_does_not_match_primary(self):
+        h=HTML.replace(b'Eagle VE144',b'Antoni Marsale HV320')
+        with self.assertRaises(ValueError):
+            extract_product(h,CFG,{})

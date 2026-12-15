@@ -61,3 +61,11 @@ Prioridade principal: Eagle VE144, monitor separado. Alternativas não substitue
 
 ## Avaliação ao longo do tempo
 Use preço total, estoque, ajuste, garantia, reputação e acessórios. O coletor extrai agregados de avaliações declarados no anúncio, quando disponíveis; não gera uma nota própria, não confunde review do produto com avaliação do vendedor e não inventa opiniões. Candidatos não qualificados ficam fora da série de recomendações.
+
+## Antoni Marsale — acrescentados em 15/12/2026
+
+- **Antoni Marsale HV110**: categoria economico; alvo sugerido R$ 1000 com frete e regulagem. Segundo a HPG, corpo maciço, espelho de ébano, componentes Boxwood e cordas Erudithus. Confirmar unidade e ajuste. Ficha comercial: https://www.hpgmusical.com/violino-antoni-marsale-serie-hv110-stradivari-44-44.html
+- **Antoni Marsale HV320**: categoria equivalente; alvo sugerido R$ 1250 com frete e regulagem. Alternativa prioritária: corpo maciço e componentes de ébano, com regulagem descrita pela HPG. Acompanhar reposição. Ficha comercial: https://www.hpgmusical.com/violino-antoni-marsale-serie-hv320-stradivari-44-44.html
+- **Antoni Marsale HV380**: categoria premium; alvo sugerido R$ 1450 com frete e regulagem. Corpo maciço e componentes de ébano segundo a HPG; acompanhar reposição e promoção excepcional. Ficha comercial: https://www.hpgmusical.com/violino-antoni-marsale-serie-hv380-stradivari.html
+
+Priorizar HV320 entre os Marsale; HV110 apenas se financeiramente vantajoso, HV380 somente promoção excepcional. A ficha da HPG é evidência comercial, não teste acústico independente. Na consulta anterior, HV110 apresentava botão de compra; HV320 e HV380 estavam esgotados. Não registrar essa informação como coleta atual nem presumir preço ou estoque no checkout. Monitorar retorno ao estoque, preço Pix e histórico. Excluir outlet, avaria, reparo, usado, tamanho fracionário e unidades sem comprovação de construção maciça e ajuste profissional das recomendações. Preços de esgotados não são ofertas vigentes.
