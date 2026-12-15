@@ -1,6 +1,6 @@
 # Violinos 4/4 — oportunidades secundárias
 
-Data: 2026-12-14 | Status: partial | Observações: 15
+Data: 2026-12-15 | Status: partial | Observações: 15
 
 Preços publicados; candidatos não qualificados automaticamente.
 
