@@ -1,6 +1,6 @@
 # Violinos 4/4 — oportunidades secundárias
 
-Data: 2026-12-15 | Status: partial | Observações: 20
+Data: 2026-12-16 | Status: partial | Observações: 19
 
 Preços publicados; candidatos não qualificados automaticamente.
 
@@ -40,10 +40,8 @@ Preços publicados; candidatos não qualificados automaticamente.
   - https://musicalcordas.com.br/produtos/violino-eagle-ve-245-4-4-ajustado/?entry_path=category&entry_category_id=14215563
 - Violino Antoni Marsale HV110 4/4: 1399.9 BRL; in_stock; not_confirmed
   - https://musicalcordas.com.br/produtos/violino-antoni-marsale-hv110-4-4-13u78/?entry_path=category&entry_category_id=14215563
-- VIOLINO EAGLE VE244 4/4 AJUSTADO POR LUTHIER PROFISSIONAL*: 1349.1 BRL; in_stock; pending_review
-  - https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve244-4-4-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765
 - VIOLINO EAGLE VE145 AJUSTADO POR LUTHIER PROFISSIONAL*: 1550.0 BRL; in_stock; pending_review
-  - https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/?entry_path=category&entry_category_id=24910765
+  - https://marcelomoreiramusical.com.br/produtos/violino-eagle-ve145-ajustado-por-luthier-profissional/
 
 ## Diagnóstico
 - search: not_configured BRAVE_SEARCH_API_KEY absent; direct URLs and configured lists still run
