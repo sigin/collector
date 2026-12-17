@@ -1,6 +1,6 @@
 # Eagle VE144 4/4
 
-Data: 2026-12-16 | Status: partial | Observações: 6
+Data: 2026-12-17 | Status: partial | Observações: 7
 
 Preços publicados; candidatos não qualificados automaticamente.
 
@@ -12,6 +12,8 @@ Preços publicados; candidatos não qualificados automaticamente.
   - https://virtudemusical.com.br/produto/violino-4-4-ajustado-eagle-ve144-completo-gratis-novas-cordas/
 - Violino 4/4 Eagle VE144: None ; in_stock; not_confirmed
   - https://www.querouminstrumento.com.br/violino-44-eagle-ve144
+- Violino 4/4 Eagle VE144 rajado Master Series | MUSICALBRAS: None ; in_stock; not_confirmed
+  - https://www.musicalbras.com.br/arcos/violino-eagle-ve144
 - Violino Eagle Ve144 4/4 Arco Breu Estojo Luxo Profissional: None ; unknown; not_confirmed
   - https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional
 - Violino Eagle VE144 Series Classic 4/4 Envernizado: 1259.1 BRL; in_stock; not_confirmed
@@ -29,6 +31,6 @@ Preços publicados; candidatos não qualificados automaticamente.
 - https://shopee.com.br/search?keyword=eagle%20ve144%20luthier: empty_unverified No extractable matching links; not proof of no offers
 - https://www.querouminstrumento.com.br/violino-44-eagle-ve144: partial Product found but no unambiguous published price
 - https://www.leimar.com.br/violino-44-rajado-eagle-ve144: error robots.txt unavailable or restricted: HTTP 403
-- https://www.musicalbras.com.br/arcos/violino-eagle-ve144: error HTTPSConnectionPool(host='www.musicalbras.com.br', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError("HTTPSConnection(host='www.musicalbras.com.br', port=443): Failed to establish a new connection: [Errno 111] Connection refused"))
+- https://www.musicalbras.com.br/arcos/violino-eagle-ve144: partial Product found but no unambiguous published price
 - https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional: partial Product found but no unambiguous published price
 - https://www.lpinstrumentosmusicais.com.br/violino-eagle-ve144-4-4-novo: error robots.txt unavailable or restricted: HTTP 403
