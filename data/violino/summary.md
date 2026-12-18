@@ -1,6 +1,6 @@
 # Eagle VE144 4/4
 
-Data: 2026-12-17 | Status: partial | Observações: 7
+Data: 2026-12-18 | Status: partial | Observações: 7
 
 Preços publicados; candidatos não qualificados automaticamente.
 
@@ -14,7 +14,7 @@ Preços publicados; candidatos não qualificados automaticamente.
   - https://www.querouminstrumento.com.br/violino-44-eagle-ve144
 - Violino 4/4 Eagle VE144 rajado Master Series | MUSICALBRAS: None ; in_stock; not_confirmed
   - https://www.musicalbras.com.br/arcos/violino-eagle-ve144
-- Violino Eagle Ve144 4/4 Arco Breu Estojo Luxo Profissional: None ; unknown; not_confirmed
+- Violino Eagle Ve144 4/4 Arco Breu Estojo Luxo Profissional: None ; out_of_stock; not_confirmed
   - https://www.miyatamusic.com.br/violino-eagle-ve144-44-arco-breu-estojo-luxo-profissional
 - Violino Eagle VE144 Series Classic 4/4 Envernizado: 1259.1 BRL; in_stock; not_confirmed
   - https://www.mundomax.com.br/violino-4-4-classic-series-ve144-envernizado-eagle
